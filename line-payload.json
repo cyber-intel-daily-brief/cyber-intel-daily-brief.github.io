@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261128-0700",
+  "report_id": "CIB-20261129-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 28 พ.ย. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 4 | High 3\nTop 3: US Air Force Cloud One Reported Breach · SoftwareOK Supply-chain Compromise · Cacti 4HTTP2SHELL Zero-day"
+        "text": "Cyber Intel Daily Brief — 29 พ.ย. 2569 (รอบ 07:00 น.)\n5 เหตุการณ์สำคัญ | Critical 2 | High 3\nTop 3: Drupal Core Active Access Bypass · GeoServer Exploited Vulnerability Chain · UK DWP Cyberattack"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 28 พ.ย. 2569",
+        "altText": "Cyber Intel Daily Brief — 29 พ.ย. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "มีรายงานว่า Cloud One ของกองทัพอากาศสหรัฐฯ ถูกเจาะและอยู่ระหว่างประเมินความเสียหาย",
+                    "text": "Drupal Core CVE-2026-136716 ถูกใช้โจมตีจริงและอาจนำไปสู่การยึดเว็บไซต์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Reuters รายงานโดยอ้างบุคคลสามรายที่ทราบเหตุการณ์ว่า Cloud One ซึ่งเป็นแพลตฟอร์ม Cloud หลักของกองทัพอากาศสหรัฐฯ ถูกเจาะ และ Cyber Command เข้าร่วมประเมินความเสียหาย กองทัพอากาศสหรัฐฯ ไม่ยืนยันรายละเอียดด้านสถานะหรือขอบเขตของระบบ",
+                    "text": "Drupal Security Team ยืนยันว่าช่องโหว่ Access bypass ใน Drupal Core ถูกใช้โจมตีจริง โดยกระทบเว็บไซต์บางส่วนที่ยังคงเปิด installer ในสถานะไม่ปลอดภัยหลังการแก้ไขก่อนหน้า",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ไฟล์ติดตั้ง Q-Dir และ DesktopOK จากเว็บไซต์ทางการถูกฝัง Python RAT",
+                    "text": "CISA เพิ่มช่องโหว่ GeoServer สองรายการใน KEV หลังมีหลักฐานการใช้โจมตีจริง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "AhnLab ASEC ยืนยันว่าพบไฟล์ติดตั้ง Q‑Dir และ DesktopOK บางรุ่นจากเว็บไซต์ SoftwareOK ถูกดัดแปลง รวมถึงพบการสร้างไฟล์อันตรายระหว่างกระบวนการอัปเดตของโปรแกรมที่ติดตั้งอยู่แล้ว",
+                    "text": "CISA เพิ่ม CVE‑2026‑129243 และ CVE‑2026‑120705 ของ OSGeo GeoServer ใน Known Exploited Vulnerabilities Catalog เมื่อ 27 พฤศจิกายน 2569 โดยช่องโหว่ทั้งสองเป็นส่วนหนึ่งของห่วงโซ่ที่อาจนำไปสู่ Remote Code Execution",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 3",
+                    "text": "HIGH · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Cacti 1.2.31 มี Zero-day RCE พร้อม PoC ขณะที่ยังไม่มีแพตช์",
+                    "text": "กระทรวงแรงงานและบำนาญสหราชอาณาจักรยืนยันเหตุโจมตีไซเบอร์และปิดบริการบางส่วน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "นักวิจัยเผยแพร่ Proof-of-concept ชื่อ 4HTTP2SHELL ซึ่งใช้คำขอ HTTP สี่ครั้งเพื่อรันคำสั่งบน Cacti Core 1.2.31 เมื่อเปิด Guest account โดยยังไม่มี CVE หรือแพตช์ และยังไม่มีหลักฐานยืนยันการใช้โจมตีจริง",
+                    "text": "Department for Work and Pensions ของสหราชอาณาจักรยืนยันความพยายามเข้าถึงระบบโดยไม่ได้รับอนุญาต และนำบริการออนไลน์บางส่วนออกจากระบบเพื่อป้องกันความเสียหาย ขณะที่การสอบสวนร่วมกับ NCSC ยังดำเนินอยู่",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
                     }
                   }
                 ]
@@ -183,11 +183,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 4",
+                    "text": "HIGH · 4",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Linux NFS2ROOT อาจทำให้ผู้โจมตีระยะไกลได้สิทธิ์ Root บน NFS Server",
+                    "text": "College Board ยืนยันเหตุเข้าถึงระบบสมัครบัญชีและ CSS Profile โดยไม่ได้รับอนุญาต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Linux Kernel CVE Team และ Red Hat เปิดเผย CVE‑2026‑99362 ซึ่งเป็น Out-of-bounds write ใน nfsd ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนอาจทำให้ Kernel crash หรืออาจรันโค้ดได้ โดยมี PoC เผยแพร่แล้ว",
+                    "text": "College Board ยืนยันว่าผู้โจมตีเข้าถึงระบบสร้างบัญชีใหม่และระบบยื่นข้อมูล CSS Profile สำหรับความช่วยเหลือทางการเงิน ทำให้ข้อมูลบัญชีพื้นฐานบางส่วนถูกเปิดดูและมีการเริ่มกระบวนการเปลี่ยนรหัสผ่านในบางบัญชี",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "SAP ตรวจพบกิจกรรมผิดปกติใน GitHub และดำเนินมาตรการป้องกันระบบพัฒนา",
+                    "text": "Korea Post เปิดเผยข้อมูลผู้รับไปรษณีย์ลงทะเบียนอย่างน้อย 113,855 รายการจากการโจมตี",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "SAP ยืนยันว่าตรวจพบกิจกรรมผิดปกติและดำเนินมาตรการเพื่อปกป้องลูกค้าและบริการ รายงานข่าวระบุว่ามีการใช้ Token ของพนักงานเข้าถึง GitHub แต่ SAP ระบุว่ายังไม่พบหลักฐานการเข้าถึงข้อมูลธุรกิจของลูกค้าโดยไม่ได้รับอนุญาต",
+                    "text": "Korea Post ยืนยันว่าผู้โจมตีเข้าถึงบริการเปลี่ยนสถานที่รับพัสดุบน Mobile Internet Post Office และเปิดดูชื่อ ที่อยู่ และหมายเลขโทรศัพท์ของผู้รับไปรษณีย์ลงทะเบียน โดยการวิเคราะห์เพียงหนึ่งวันพบข้อมูลอย่างน้อย 113,855 รายการ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,117 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-28/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 6",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "Boston Scientific แจ้งเหตุ Vishing นำไปสู่การดาวน์โหลดข้อมูลส่วนบุคคลและสุขภาพ",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "Boston Scientific แจ้งว่าผู้โจมตีใช้ Social engineering แบบ Vishing เข้าถึง Cloud-based business applications และดาวน์โหลดข้อมูลระหว่าง 7–12 พฤษภาคม 2569 ก่อนบริษัทระบุผู้ได้รับผลกระทบและเริ่มแจ้งเตือนในเดือนพฤศจิกายน",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-28/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 7",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "pCloud ยืนยันการโจมตี pCloud Pass และการพยายามเข้าสู่ระบบบัญชีบางส่วน",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "pCloud ระบุว่าการโจมตี pCloud Pass ถูกควบคุมแล้ว มีอีเมลของผู้ใช้จำนวนน้อยถูกเปิดเผยและเกิดความพยายามเข้าสู่ระบบ บริษัทระบุว่าข้อมูลใน Vault เข้ารหัสบนอุปกรณ์และไม่ได้รับการยืนยันว่าถูกถอดรหัส",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
                     }
                   }
                 ]
