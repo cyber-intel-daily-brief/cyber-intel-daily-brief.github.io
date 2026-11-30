@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261129-0700",
+  "report_id": "CIB-20261130-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 29 พ.ย. 2569 (รอบ 07:00 น.)\n5 เหตุการณ์สำคัญ | Critical 2 | High 3\nTop 3: Drupal Core Active Access Bypass · GeoServer Exploited Vulnerability Chain · UK DWP Cyberattack"
+        "text": "Cyber Intel Daily Brief — 30 พ.ย. 2569 (รอบ 07:00 น.)\n6 เหตุการณ์สำคัญ | Critical 1 | High 5\nTop 3: Erlang/OTP TLS Authentication Bypass · Malicious GGUF Model Supply Chain · New Balance Japan KARTE Breach"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 29 พ.ย. 2569",
+        "altText": "Cyber Intel Daily Brief — 30 พ.ย. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Drupal Core CVE-2026-136716 ถูกใช้โจมตีจริงและอาจนำไปสู่การยึดเว็บไซต์",
+                    "text": "Erlang/OTP TLS 1.2 Client อาจยอมรับ Server ที่ไม่มี Certificate",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Drupal Security Team ยืนยันว่าช่องโหว่ Access bypass ใน Drupal Core ถูกใช้โจมตีจริง โดยกระทบเว็บไซต์บางส่วนที่ยังคงเปิด installer ในสถานะไม่ปลอดภัยหลังการแก้ไขก่อนหน้า",
+                    "text": "Erlang/OTP เปิดเผย CVE‑2026‑124286 ระดับ Critical ซึ่งทำให้ TLS 1.2 หรือ DTLS Client บางรูปแบบสามารถจบ Handshake ได้ แม้ Server ไม่ส่ง Certificate และใช้ ServerKeyExchange ที่ไม่มีลายเซ็น",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
                     }
                   }
                 ]
@@ -73,11 +73,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 2",
+                    "text": "HIGH · 2",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CISA เพิ่มช่องโหว่ GeoServer สองรายการใน KEV หลังมีหลักฐานการใช้โจมตีจริง",
+                    "text": "พบ GGUF Models บน Hugging Face ซ่อน Windows RAT และ Poisoned Chat Template",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CISA เพิ่ม CVE‑2026‑129243 และ CVE‑2026‑120705 ของ OSGeo GeoServer ใน Known Exploited Vulnerabilities Catalog เมื่อ 27 พฤศจิกายน 2569 โดยช่องโหว่ทั้งสองเป็นส่วนหนึ่งของห่วงโซ่ที่อาจนำไปสู่ Remote Code Execution",
+                    "text": "Malspark รายงานว่าการสแกน Public model repositories พบ GGUF Models อันตราย 5 รายการ ซึ่งบางไฟล์ซ่อน Windows RAT ต่อท้าย Tensor และแก้ Chat template เพื่อแสดงคำสั่งที่อาจนำไปสู่การรัน Payload",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "กระทรวงแรงงานและบำนาญสหราชอาณาจักรยืนยันเหตุโจมตีไซเบอร์และปิดบริการบางส่วน",
+                    "text": "New Balance Japan เปิดเผยข้อมูลลูกค้า 3.74 ล้านรายการจากเหตุ KARTE",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Department for Work and Pensions ของสหราชอาณาจักรยืนยันความพยายามเข้าถึงระบบโดยไม่ได้รับอนุญาต และนำบริการออนไลน์บางส่วนออกจากระบบเพื่อป้องกันความเสียหาย ขณะที่การสอบสวนร่วมกับ NCSC ยังดำเนินอยู่",
+                    "text": "New Balance Japan ยืนยันว่าข้อมูลลูกค้าจาก Official Online Store ได้รับผลกระทบจากการเข้าถึงบริการ KARTE ของ PLAID โดยไม่ได้รับอนุญาต ข้อมูลสูงสุดประมาณ 3.74 ล้านรายการเกี่ยวข้องกับ Customer ID, เพศ, วันเกิด และสินค้าที่ซื้อล่าสุด",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "College Board ยืนยันเหตุเข้าถึงระบบสมัครบัญชีและ CSS Profile โดยไม่ได้รับอนุญาต",
+                    "text": "Telegram แจ้งเตือนผู้ใช้ iPhone ที่ใช้ iOS รุ่นเก่าให้อัปเดตระบบทันที",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "College Board ยืนยันว่าผู้โจมตีเข้าถึงระบบสร้างบัญชีใหม่และระบบยื่นข้อมูล CSS Profile สำหรับความช่วยเหลือทางการเงิน ทำให้ข้อมูลบัญชีพื้นฐานบางส่วนถูกเปิดดูและมีการเริ่มกระบวนการเปลี่ยนรหัสผ่านในบางบัญชี",
+                    "text": "Telegram เริ่มส่งคำเตือนไปยังผู้ใช้ iPhone ที่ใช้ iOS รุ่นเก่า หลังผู้ก่อตั้ง Telegram กล่าวอ้างว่ามีการโจมตีอุปกรณ์ในวงกว้างและเพียงเปิดเว็บไซต์ก็อาจถูกโจมตีได้ อย่างไรก็ดี ขนาดการโจมตีและช่องโหว่ที่ใช้ยังไม่มีข้อมูลยืนยัน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Korea Post เปิดเผยข้อมูลผู้รับไปรษณีย์ลงทะเบียนอย่างน้อย 113,855 รายการจากการโจมตี",
+                    "text": "อัปเดต DWP: ยังไม่พบหลักฐานข้อมูลลูกค้าสูญหาย แต่บริการออนไลน์ยังหยุดชะงัก",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Korea Post ยืนยันว่าผู้โจมตีเข้าถึงบริการเปลี่ยนสถานที่รับพัสดุบน Mobile Internet Post Office และเปิดดูชื่อ ที่อยู่ และหมายเลขโทรศัพท์ของผู้รับไปรษณีย์ลงทะเบียน โดยการวิเคราะห์เพียงหนึ่งวันพบข้อมูลอย่างน้อย 113,855 รายการ",
+                    "text": "Department for Work and Pensions อัปเดตเมื่อ 29 พฤศจิกายนว่า การสอบสวนเหตุโจมตียังดำเนินอยู่และยังไม่พบหลักฐานการสูญหายของข้อมูลลูกค้า ขณะที่บริการออนไลน์บางส่วนยังไม่พร้อมใช้งาน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-29/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 6",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "อัปเดต Cloud One: แหล่งข่าวระบุระบบภารกิจสำคัญและชั้นความลับไม่ถูกกระทบ",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Associated Press รายงานข้อมูลอัปเดตจากบุคคลที่ทราบเหตุการณ์ว่า การบุกรุก Cloud One ไม่กระทบระบบ Mission-critical หรือ Classified และ Pentagon Cyber Defense Command ได้ลดภัยคุกคามแล้ว ขณะที่การสอบสวนยังดำเนินอยู่",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
                     }
                   }
                 ]
