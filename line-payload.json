@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261130-0700",
+  "report_id": "CIB-20261201-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 30 พ.ย. 2569 (รอบ 07:00 น.)\n6 เหตุการณ์สำคัญ | Critical 1 | High 5\nTop 3: Erlang/OTP TLS Authentication Bypass · Malicious GGUF Model Supply Chain · New Balance Japan KARTE Breach"
+        "text": "Cyber Intel Daily Brief — 1 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: WP Rocket Active RCE Exploitation · React2Keys Credential Theft Campaign · RabbitMQ OAuth2 Token Bypass"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 30 พ.ย. 2569",
+        "altText": "Cyber Intel Daily Brief — 1 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Erlang/OTP TLS 1.2 Client อาจยอมรับ Server ที่ไม่มี Certificate",
+                    "text": "WP Rocket ถูกโจมตีผ่านช่องโหว่ RCE ที่ไม่ต้องยืนยันตัวตน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Erlang/OTP เปิดเผย CVE‑2026‑124286 ระดับ Critical ซึ่งทำให้ TLS 1.2 หรือ DTLS Client บางรูปแบบสามารถจบ Handshake ได้ แม้ Server ไม่ส่ง Certificate และใช้ ServerKeyExchange ที่ไม่มีลายเซ็น",
+                    "text": "ผู้พัฒนา WP Rocket และ Patchstack ยืนยันการโจมตีอัตโนมัติที่ใช้ CVE‑2026‑125812 เพื่อเขียนและรัน PHP บนเว็บไซต์ WordPress ที่มีการตั้งค่าบางรายการ โดยไม่ต้องยืนยันตัวตน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-01/"
                     }
                   }
                 ]
@@ -73,11 +73,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 2",
+                    "text": "CRITICAL · 2",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "พบ GGUF Models บน Hugging Face ซ่อน Windows RAT และ Poisoned Chat Template",
+                    "text": "React2Keys ใช้ React2Shell ขโมย Credentials กว่า 50,000 รายการ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Malspark รายงานว่าการสแกน Public model repositories พบ GGUF Models อันตราย 5 รายการ ซึ่งบางไฟล์ซ่อน Windows RAT ต่อท้าย Tensor และแก้ Chat template เพื่อแสดงคำสั่งที่อาจนำไปสู่การรัน Payload",
+                    "text": "CloudSEK เปิดเผยแคมเปญ React2Keys ที่ใช้ช่องโหว่ React2Shell ในระบบที่ยังไม่แก้ไข เพื่อขโมย Credentials และ Secrets มากกว่า 50,000 รายการจาก Host กว่า 19,000 แห่ง ซึ่งเชื่อมโยงกับองค์กรกว่า 400 แห่ง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-01/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 3",
+                    "text": "CRITICAL · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "New Balance Japan เปิดเผยข้อมูลลูกค้า 3.74 ล้านรายการจากเหตุ KARTE",
+                    "text": "RabbitMQ OAuth2 อาจออก Privileged Token ให้ผู้ไม่ยืนยันตัวตน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "New Balance Japan ยืนยันว่าข้อมูลลูกค้าจาก Official Online Store ได้รับผลกระทบจากการเข้าถึงบริการ KARTE ของ PLAID โดยไม่ได้รับอนุญาต ข้อมูลสูงสุดประมาณ 3.74 ล้านรายการเกี่ยวข้องกับ Customer ID, เพศ, วันเกิด และสินค้าที่ซื้อล่าสุด",
+                    "text": "RabbitMQ เปิดเผยช่องโหว่ระดับ Critical ใน OAuth2 token-endpoint proxy ซึ่งอาจเปิดให้ผู้ที่เข้าถึง Management port ขอ Token ที่มีสิทธิ์สูงได้โดยไม่ต้องยืนยันตัวตน ภายใต้การตั้งค่าที่เข้าเงื่อนไข",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-01/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Telegram แจ้งเตือนผู้ใช้ iPhone ที่ใช้ iOS รุ่นเก่าให้อัปเดตระบบทันที",
+                    "text": "อัปเดต Cacti 4HTTP2SHELL: พบการโจมตีหลัง PoC ถูกเผยแพร่",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Telegram เริ่มส่งคำเตือนไปยังผู้ใช้ iPhone ที่ใช้ iOS รุ่นเก่า หลังผู้ก่อตั้ง Telegram กล่าวอ้างว่ามีการโจมตีอุปกรณ์ในวงกว้างและเพียงเปิดเว็บไซต์ก็อาจถูกโจมตีได้ อย่างไรก็ดี ขนาดการโจมตีและช่องโหว่ที่ใช้ยังไม่มีข้อมูลยืนยัน",
+                    "text": "มีรายงานการตรวจพบความพยายามใช้ 4HTTP2SHELL ต่อระบบ Cacti หลังเผยแพร่ PoC โดยช่องโหว่ SQL injection สามารถถูกเชื่อมกับ Guest access เพื่อไปถึงการรันคำสั่งบน Server ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-01/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "อัปเดต DWP: ยังไม่พบหลักฐานข้อมูลลูกค้าสูญหาย แต่บริการออนไลน์ยังหยุดชะงัก",
+                    "text": "easyDNS ยืนยันข้อมูลลูกค้าและ AWS Keys บางส่วนถูกเปิดเผย",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Department for Work and Pensions อัปเดตเมื่อ 29 พฤศจิกายนว่า การสอบสวนเหตุโจมตียังดำเนินอยู่และยังไม่พบหลักฐานการสูญหายของข้อมูลลูกค้า ขณะที่บริการออนไลน์บางส่วนยังไม่พร้อมใช้งาน",
+                    "text": "easyDNS ยืนยันการเข้าถึงบัญชี AWS ของบริษัทโดยไม่ได้รับอนุญาต พร้อมรายงานการนำ AWS Keys ที่ลูกค้าเก็บไว้สำหรับ easyRoute53 ไปใช้งาน และพบว่าข้อมูลลูกค้าบางส่วนได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-01/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "อัปเดต Cloud One: แหล่งข่าวระบุระบบภารกิจสำคัญและชั้นความลับไม่ถูกกระทบ",
+                    "text": "Turnitin ยืนยัน Unauthorized Access และข้อมูลบัญชีผู้ใช้บางส่วนได้รับผลกระทบ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Associated Press รายงานข้อมูลอัปเดตจากบุคคลที่ทราบเหตุการณ์ว่า การบุกรุก Cloud One ไม่กระทบระบบ Mission-critical หรือ Classified และ Pentagon Cyber Defense Command ได้ลดภัยคุกคามแล้ว ขณะที่การสอบสวนยังดำเนินอยู่",
+                    "text": "Turnitin ยืนยันว่ามีการเข้าถึงระบบที่รองรับ Similarity, SimCheck, iThenticate และ Feedback Studio โดยไม่ได้รับอนุญาตระหว่าง 1 ตุลาคมถึง 23 พฤศจิกายน และข้อมูลชื่อกับอีเมลของผู้ใช้บางส่วนอาจได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-11-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-01/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 7",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "dm เปิดเผยเหตุข้อมูลลูกค้ารั่วจากผู้ให้บริการ Bazaarvoice",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "dm-drogerie markt เปิดเผยว่า Bazaarvoice ซึ่งให้บริการจัดการ Product reviews ถูกโจมตีและข้อมูลลูกค้าที่สั่งซื้อออนไลน์บางส่วนถูกเข้าถึง เหตุครอบคลุมลูกค้าในหลายประเทศของเครือ dm",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-01/"
                     }
                   }
                 ]
