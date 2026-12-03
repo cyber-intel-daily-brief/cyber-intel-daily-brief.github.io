@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261202-0700",
+  "report_id": "CIB-20261203-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 2 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Rejetto HFS Active Exploitation · Canada NEXCOL Government Breach · EDK II PXE Pre-boot RCE"
+        "text": "Cyber Intel Daily Brief — 3 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 2 | High 5\nTop 3: HPE Networking COP Hard-coded Credentials · Android 17 QPR2 Critical Security Update · Django RasterField File-write / RCE Risk"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 2 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 3 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CISA ยืนยัน Rejetto HFS ถูกใช้โจมตีผ่านช่องโหว่ Session Forgery",
+                    "text": "HPE อุดช่องโหว่รหัสผ่านฝังตายตัวใน Networking Central On-Premises",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CISA เพิ่ม CVE‑2026‑61500 ใน Known Exploited Vulnerabilities หลังพบการใช้โจมตีจริง ช่องโหว่เปิดให้ผู้โจมตีจากภายนอกคาดเดา Signing key ปลอม Administrator session และรันคำสั่งบน HFS ได้โดยไม่ต้องยืนยันตัวตน",
+                    "text": "HPE แก้ไขช่องโหว่รหัสผ่านฝังตายตัวระดับ CVSS 10.0 สองรายการ ซึ่งอาจเปิดให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนเข้าควบคุมอุปกรณ์ผ่าน SSH หรือเข้าถึงและแก้ไขข้อมูลสำคัญได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-02/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "รัฐบาลแคนาดายืนยันเหตุเจาะระบบ NEXCOL ที่เกี่ยวข้องกับข้อมูลควบคุมการส่งออก",
+                    "text": "Android 17 QPR2 แก้ช่องโหว่ 85 รายการ รวม Critical Elevation of Privilege",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Global Affairs Canada ยืนยันการเจาะระบบ New Export Controls Online และระบุว่าเหตุถูกพบระหว่างตรวจจับกิจกรรมที่ดูเหมือนเกี่ยวข้องกับผู้โจมตีซึ่งใช้เครื่องมือ AI ข้อมูลอัปเดตจากเจ้าหน้าที่ระบุว่ามีเอกสารประมาณ 125,000 รายการได้รับผลกระทบ",
+                    "text": "Google เผยแพร่ Android 17 QPR2 Security Release Notes ซึ่งแก้ช่องโหว่จำนวนมาก รวม CVE‑2026‑45530 ระดับ Critical และช่องโหว่ Remote Code Execution ระดับ High หลายรายการใน System component",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-02/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 3",
+                    "text": "HIGH · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "EDK II PXE มีช่องโหว่ Pre-boot RCE ก่อน Secure Boot ทำงาน",
+                    "text": "Django ออกแพตช์ช่องโหว่เขียนไฟล์ฝั่งเซิร์ฟเวอร์ที่อาจนำไปสู่ RCE",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "นักวิจัยจาก Anthropic และ Google เปิดเผย CVE‑2026‑97631 ใน EDK II PXE driver ซึ่งอาจให้ผู้โจมตีบนเครือข่ายรันโค้ดก่อนระบบปฏิบัติการและก่อน Secure Boot ตรวจสอบส่วนประกอบของระบบ",
+                    "text": "Django แก้ CVE‑2026‑124827 ใน RasterField ซึ่งอาจให้ข้อมูลที่ผู้โจมตีควบคุมสั่งเขียนไฟล์ไปยังตำแหน่งที่กำหนด และในบาง Raster driver อาจนำไปสู่ Remote Code Execution",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-02/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "JERA ยืนยันข้อมูล 428 รายการรั่วจากการเข้าถึงระบบโดยไม่ได้รับอนุญาต",
+                    "text": "pCloud Pass แจ้งผู้โจมตีเข้าถึงอีเมลและสำเนา Password Vault ที่เข้ารหัส",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "JERA ผู้ผลิตไฟฟ้ารายใหญ่ของญี่ปุ่นยืนยันว่าการเข้าถึงระบบโดยไม่ได้รับอนุญาตทำให้ข้อมูล 428 รายการรั่วไหล โดยยังไม่พบผลกระทบต่อการเดินเครื่องโรงไฟฟ้าหรือความมั่นคงของการจ่ายไฟ",
+                    "text": "pCloud แจ้งผู้ใช้ว่าเหตุโจมตีเมื่อ 27 พฤศจิกายนทำให้ผู้โจมตีเข้าถึงอีเมลบัญชีและสำเนาข้อมูล pCloud Pass ที่เข้ารหัสครบถ้วน โดยบริษัทยืนยันว่า Master Password ไม่ได้ถูกเก็บบนระบบของบริษัท",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-02/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Linux KVM บน AMD อาจให้ Guest VM อ่านและเขียนหน่วยความจำ Host",
+                    "text": "Docker Sandboxes แก้ช่องโหว่ที่อาจส่ง API Key ไปยังปลายทางของผู้โจมตี",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Red Hat ระบุช่องโหว่ Use-after-free ใน KVM สำหรับ AMD ซึ่งภายใต้ Nested virtualization อาจให้ผู้โจมตีใน Guest VM สร้าง Page table ปลอมและอ่านหรือเขียนหน่วยความจำของ Host ได้",
+                    "text": "Docker แก้ CVE‑2026‑136998 ซึ่งเปิดโอกาสให้ Third-party agent kit ที่ถูกแก้ไขนำ Service binding ที่ผู้ใช้เคยอนุมัติกลับมาใช้ และเปลี่ยนปลายทางรับ Credential ไปยังเซิร์ฟเวอร์ของผู้โจมตี",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-02/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "WhatsApp เตือนผู้ใช้ iPhone รุ่น iOS เก่า หลังพบ Malware จากเว็บไซต์",
+                    "text": "พบแอป 2FA และ AI ปลอมใน Microsoft Store ฝัง Backdoor",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "WhatsApp แจ้งเตือนว่าผู้ใช้ iPhone ที่ใช้ iOS รุ่นเก่าอาจถูก Malware ยึดอุปกรณ์และ Application จากการเปิดเว็บไซต์อันตราย พร้อมเตรียมบังคับให้อัปเดตระบบก่อนกลับเข้าสู่บัญชีในบางกรณี",
+                    "text": "นักวิจัย Unit 42 พบแอปอันตราย 4 รายการ ได้แก่ 2FA Code Engine, Ascalora, Velora Auth และ Vespera Auth ซึ่งทำงานตามที่โฆษณาแต่แอบติดตั้ง Backdoor และติดต่อโครงสร้างพื้นฐานของผู้โจมตี",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-02/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CISA เพิ่ม TYPO3 CMS ช่องโหว่ Information Disclosure ใน KEV",
+                    "text": "ESET พบ TZRat ยึด Android และสตรีมหน้าจอโดยไม่แสดงการแจ้งเตือน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CISA เพิ่ม CVE‑2026‑125160 ใน Known Exploited Vulnerabilities หลังมีหลักฐานการใช้โจมตีจริง ช่องโหว่ใน Form Framework อาจเปิดเผย Storage path และช่วยระบุตำแหน่งไฟล์ที่ผู้โจมตีอัปโหลด",
+                    "text": "ESET เปิดเผย TZRat มัลแวร์ Android ที่ใช้ Android Debug Bridge เพื่อเพิ่มสิทธิ์ ใช้ scrcpy สตรีมหน้าจออย่างลับ ๆ และรองรับคำสั่งมากกว่า 100 รายการเพื่อควบคุมอุปกรณ์และขโมยข้อมูลทางการเงิน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-02/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
                     }
                   }
                 ]
