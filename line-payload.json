@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261203-0700",
+  "report_id": "CIB-20261204-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 3 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 2 | High 5\nTop 3: HPE Networking COP Hard-coded Credentials · Android 17 QPR2 Critical Security Update · Django RasterField File-write / RCE Risk"
+        "text": "Cyber Intel Daily Brief — 4 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Linux Netfilter IPv6 Firewall Bypass · vBulletin2Shell RCE · Entra ID Device-code Phishing"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 3 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 4 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HPE อุดช่องโหว่รหัสผ่านฝังตายตัวใน Networking Central On-Premises",
+                    "text": "Linux Netfilter มีช่องโหว่ข้ามกฎ Firewall ผ่าน IPv6",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "HPE แก้ไขช่องโหว่รหัสผ่านฝังตายตัวระดับ CVSS 10.0 สองรายการ ซึ่งอาจเปิดให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนเข้าควบคุมอุปกรณ์ผ่าน SSH หรือเข้าถึงและแก้ไขข้อมูลสำคัญได้",
+                    "text": "Red Hat จัดระดับ CVE-2026-139281 เป็น Critical (CVSS 9.1) โดยแพ็กเก็ต IPv6 fragment ที่สร้างเฉพาะอาจทำให้ conntrack จำแนกทราฟฟิกผิดและข้ามกฎ Firewall ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Android 17 QPR2 แก้ช่องโหว่ 85 รายการ รวม Critical Elevation of Privilege",
+                    "text": "vBulletin2Shell เปิดทาง RCE โดยไม่ต้องยืนยันตัวตน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Google เผยแพร่ Android 17 QPR2 Security Release Notes ซึ่งแก้ช่องโหว่จำนวนมาก รวม CVE‑2026‑45530 ระดับ Critical และช่องโหว่ Remote Code Execution ระดับ High หลายรายการใน System component",
+                    "text": "CVE-2026-137330 กระทบ vBulletin รุ่นก่อน Patch Level 1 ที่กำหนด และมี Proof-of-Concept เผยแพร่สู่สาธารณะแล้ว แม้ยังไม่พบข้อมูลยืนยันการโจมตีจริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 3",
+                    "text": "CRITICAL · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Django ออกแพตช์ช่องโหว่เขียนไฟล์ฝั่งเซิร์ฟเวอร์ที่อาจนำไปสู่ RCE",
+                    "text": "TeamCity ช่องโหว่ยึด Build Agent โดยไม่ต้องยืนยันตัวตน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Django แก้ CVE‑2026‑124827 ใน RasterField ซึ่งอาจให้ข้อมูลที่ผู้โจมตีควบคุมสั่งเขียนไฟล์ไปยังตำแหน่งที่กำหนด และในบาง Raster driver อาจนำไปสู่ Remote Code Execution",
+                    "text": "CVE-2026-136858 อาจให้อุปกรณ์ภายนอกปลอมเป็น Build Agent ที่ได้รับอนุญาต เข้าถึง Secret และแก้ไขผล Build หรือ Artifact ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "pCloud Pass แจ้งผู้โจมตีเข้าถึงอีเมลและสำเนา Password Vault ที่เข้ารหัส",
+                    "text": "Device-code phishing ฝังอุปกรณ์เถื่อนใน Entra ID 305 องค์กร",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "pCloud แจ้งผู้ใช้ว่าเหตุโจมตีเมื่อ 27 พฤศจิกายนทำให้ผู้โจมตีเข้าถึงอีเมลบัญชีและสำเนาข้อมูล pCloud Pass ที่เข้ารหัสครบถ้วน โดยบริษัทยืนยันว่า Master Password ไม่ได้ถูกเก็บบนระบบของบริษัท",
+                    "text": "Huntress พบการลงทะเบียนอุปกรณ์เถื่อน 468 ครั้งใน 305 องค์กร และเตือนว่าการเปลี่ยนรหัสผ่านอย่างเดียวไม่ตัดสิทธิ์ Primary Refresh Token",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Docker Sandboxes แก้ช่องโหว่ที่อาจส่ง API Key ไปยังปลายทางของผู้โจมตี",
+                    "text": "แอปปลอม Meta Ads Manager บน App Store ขโมย Facebook Session",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Docker แก้ CVE‑2026‑136998 ซึ่งเปิดโอกาสให้ Third-party agent kit ที่ถูกแก้ไขนำ Service binding ที่ผู้ใช้เคยอนุมัติกลับมาใช้ และเปลี่ยนปลายทางรับ Credential ไปยังเซิร์ฟเวอร์ของผู้โจมตี",
+                    "text": "นักวิจัยพบแอปปลอม 19 รายการใช้ Browser ภายในอ่าน Session Cookie ของ Facebook โดยบางรายการซื้ออันดับโฆษณาเหนือแอปจริง ก่อน Apple ลบออก",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "พบแอป 2FA และ AI ปลอมใน Microsoft Store ฝัง Backdoor",
+                    "text": "ReLeak เปิดช่อง Zero-click Data Exfiltration จาก Microsoft 365 Copilot",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "นักวิจัย Unit 42 พบแอปอันตราย 4 รายการ ได้แก่ 2FA Code Engine, Ascalora, Velora Auth และ Vespera Auth ซึ่งทำงานตามที่โฆษณาแต่แอบติดตั้ง Backdoor และติดต่อโครงสร้างพื้นฐานของผู้โจมตี",
+                    "text": "Cato AI Labs สาธิตสามเส้นทางโจมตีที่ใช้ Email แฝงคำสั่งให้ Copilot ส่งข้อมูลภายในออกไปโดยผู้ใช้ไม่ต้องเปิดข้อความ โดย Microsoft แก้ไขแล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ESET พบ TZRat ยึด Android และสตรีมหน้าจอโดยไม่แสดงการแจ้งเตือน",
+                    "text": "Port of Rotterdam เปิดเผยเหตุข้อมูลพนักงานรั่วไหล",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ESET เปิดเผย TZRat มัลแวร์ Android ที่ใช้ Android Debug Bridge เพื่อเพิ่มสิทธิ์ ใช้ scrcpy สตรีมหน้าจออย่างลับ ๆ และรองรับคำสั่งมากกว่า 100 รายการเพื่อควบคุมอุปกรณ์และขโมยข้อมูลทางการเงิน",
+                    "text": "หน่วยงานท่าเรือยืนยันว่าผู้โจมตีเข้าถึงชื่อ ตำแหน่ง เบอร์โทรศัพท์ธุรกิจ และอีเมลของพนักงาน แต่ไม่มีผลต่อการเดินเรือหรือข้อมูลลูกค้า",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-03/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
                     }
                   }
                 ]
