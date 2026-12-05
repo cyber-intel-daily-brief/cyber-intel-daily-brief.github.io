@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261204-0700",
+  "report_id": "CIB-20261205-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 4 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Linux Netfilter IPv6 Firewall Bypass · vBulletin2Shell RCE · Entra ID Device-code Phishing"
+        "text": "Cyber Intel Daily Brief — 5 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: TeamCity Active Exploitation · Veeam VSPC Active Exploitation · OpenEMR Multi-CVE Exploitation"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 4 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 5 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Linux Netfilter มีช่องโหว่ข้ามกฎ Firewall ผ่าน IPv6",
+                    "text": "TeamCity ถูกพยายามโจมตีหลังเปิดเผยช่องโหว่ยึด Build Agent",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Red Hat จัดระดับ CVE-2026-139281 เป็น Critical (CVSS 9.1) โดยแพ็กเก็ต IPv6 fragment ที่สร้างเฉพาะอาจทำให้ conntrack จำแนกทราฟฟิกผิดและข้ามกฎ Firewall ได้",
+                    "text": "พบความพยายามใช้ CVE-2026-136858 เพียงหนึ่งวันหลังเปิดเผย ช่องโหว่เปิดทางให้ปลอมเป็น Build Agent และเข้าถึงงาน Build หรือ Secret ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "vBulletin2Shell เปิดทาง RCE โดยไม่ต้องยืนยันตัวตน",
+                    "text": "Veeam Service Provider Console ถูกโจมตีผ่านสองช่องโหว่สำคัญ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-137330 กระทบ vBulletin รุ่นก่อน Patch Level 1 ที่กำหนด และมี Proof-of-Concept เผยแพร่สู่สาธารณะแล้ว แม้ยังไม่พบข้อมูลยืนยันการโจมตีจริง",
+                    "text": "ศูนย์ความมั่นคงไซเบอร์แคนาดายืนยันการโจมตี CVE-2026-58072 และ CVE-2026-58073 ซึ่งอาจนำไปสู่การยึดระบบจัดการสำรองข้อมูล",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "TeamCity ช่องโหว่ยึด Build Agent โดยไม่ต้องยืนยันตัวตน",
+                    "text": "OpenEMR ถูกโจมตีผ่านแปดช่องโหว่เพื่อขโมยข้อมูลและฝัง Webshell",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-136858 อาจให้อุปกรณ์ภายนอกปลอมเป็น Build Agent ที่ได้รับอนุญาต เข้าถึง Secret และแก้ไขผล Build หรือ Artifact ได้",
+                    "text": "VulnCheck บันทึกการโจมตี 1,053 ครั้งผ่านช่องโหว่ OpenEMR แปดรายการ โดยพบพฤติกรรมขโมยข้อมูลรับรองและติดตั้ง Webshell",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Device-code phishing ฝังอุปกรณ์เถื่อนใน Entra ID 305 องค์กร",
+                    "text": "Acronis Backup Plugin ถูกใช้โจมตีเพื่อเปิดเผยข้อมูลสำคัญ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Huntress พบการลงทะเบียนอุปกรณ์เถื่อน 468 ครั้งใน 305 องค์กร และเตือนว่าการเปลี่ยนรหัสผ่านอย่างเดียวไม่ตัดสิทธิ์ Primary Refresh Token",
+                    "text": "Acronis ยืนยันการโจมตีแบบจำกัดเป้าหมายต่อ CVE-2026-87887 และ CISA เพิ่มช่องโหว่เข้าสู่ Known Exploited Vulnerabilities Catalog",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "แอปปลอม Meta Ads Manager บน App Store ขโมย Facebook Session",
+                    "text": "เว็บไซต์ทางการ G.SKILL ถูกแทรกแซงเพื่อแจกจ่ายโปรแกรมติดตั้งมี Backdoor",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "นักวิจัยพบแอปปลอม 19 รายการใช้ Browser ภายในอ่าน Session Cookie ของ Facebook โดยบางรายการซื้ออันดับโฆษณาเหนือแอปจริง ก่อน Apple ลบออก",
+                    "text": "ลิงก์ดาวน์โหลดจากเว็บไซต์ทางการนำไปยังโปรแกรมติดตั้งที่มี Backdoor สร้างความเสี่ยงต่อผู้ใช้ที่ดาวน์โหลด Utility จากช่องทางดังกล่าว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ReLeak เปิดช่อง Zero-click Data Exfiltration จาก Microsoft 365 Copilot",
+                    "text": "Woolworths เปิดเผยเหตุข้อมูลลูกค้าราว 14 ล้านรายการถูกเข้าถึง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Cato AI Labs สาธิตสามเส้นทางโจมตีที่ใช้ Email แฝงคำสั่งให้ Copilot ส่งข้อมูลภายในออกไปโดยผู้ใช้ไม่ต้องเปิดข้อความ โดย Microsoft แก้ไขแล้ว",
+                    "text": "Woolworths ระบุว่าฐานข้อมูลซึ่งมีข้อมูลลูกค้าประมาณ 14 ล้านรายการถูกเข้าถึง โดยไม่กระทบรหัสผ่านหรือข้อมูลบัตรชำระเงิน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Port of Rotterdam เปิดเผยเหตุข้อมูลพนักงานรั่วไหล",
+                    "text": "DoorDash ยืนยันผู้โจมตีใช้ AI Automation ช่วยขโมยข้อมูลลูกค้า",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "หน่วยงานท่าเรือยืนยันว่าผู้โจมตีเข้าถึงชื่อ ตำแหน่ง เบอร์โทรศัพท์ธุรกิจ และอีเมลของพนักงาน แต่ไม่มีผลต่อการเดินเรือหรือข้อมูลลูกค้า",
+                    "text": "DoorDash ยืนยันว่าผู้โจมตีใช้ AI Automation เจาะช่องโหว่และเข้าถึงข้อมูลติดต่อบางส่วน แต่ไม่กระทบรหัสผ่านหรือข้อมูลบัตรเต็มรูปแบบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-04/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
                     }
                   }
                 ]
