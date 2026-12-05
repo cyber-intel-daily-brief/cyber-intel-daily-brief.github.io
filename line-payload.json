@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261205-0700",
+  "report_id": "CIB-20261206-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 5 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: TeamCity Active Exploitation · Veeam VSPC Active Exploitation · OpenEMR Multi-CVE Exploitation"
+        "text": "Cyber Intel Daily Brief — 6 ธ.ค. 2569 (รอบ 07:00 น.)\n5 เหตุการณ์สำคัญ | Critical 2 | High 3\nTop 3: Azure APIM Active Exploitation · PingIDM Active Exploitation · Mixpanel Security Incident"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 5 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 6 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "TeamCity ถูกพยายามโจมตีหลังเปิดเผยช่องโหว่ยึด Build Agent",
+                    "text": "Azure API Management ถูกใช้โจมตีผ่านช่องโหว่สิทธิ์จัดการระบบ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "พบความพยายามใช้ CVE-2026-136858 เพียงหนึ่งวันหลังเปิดเผย ช่องโหว่เปิดทางให้ปลอมเป็น Build Agent และเข้าถึงงาน Build หรือ Secret ได้",
+                    "text": "CISA เพิ่ม CVE-2026-139934 เข้าสู่ KEV หลังยืนยันการใช้โจมตี ช่องโหว่เปิดทางให้ผู้โจมตีระยะไกลที่ไม่ผ่านการยืนยันตัวตนดำเนินการด้านบริหารบน APIM Classic ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Veeam Service Provider Console ถูกโจมตีผ่านสองช่องโหว่สำคัญ",
+                    "text": "PingIDM สองช่องโหว่ถูกใช้โจมตีเพื่อยกระดับสิทธิ์และควบคุมระบบ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ศูนย์ความมั่นคงไซเบอร์แคนาดายืนยันการโจมตี CVE-2026-58072 และ CVE-2026-58073 ซึ่งอาจนำไปสู่การยึดระบบจัดการสำรองข้อมูล",
+                    "text": "CISA ยืนยันการใช้ CVE-2026-80325 และ CVE-2026-80326 ในการโจมตี ซึ่งอาจนำไปสู่การรันสคริปต์หรือข้ามการควบคุมสิทธิ์ในระบบบริหารตัวตน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 3",
+                    "text": "HIGH · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "OpenEMR ถูกโจมตีผ่านแปดช่องโหว่เพื่อขโมยข้อมูลและฝัง Webshell",
+                    "text": "Mixpanel แจ้งเหตุโจมตีผ่านช่องโหว่ซอฟต์แวร์ Open-source ภายนอก",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "VulnCheck บันทึกการโจมตี 1,053 ครั้งผ่านช่องโหว่ OpenEMR แปดรายการ โดยพบพฤติกรรมขโมยข้อมูลรับรองและติดตั้ง Webshell",
+                    "text": "Mixpanel ระบุว่าผู้โจมตีเริ่มใช้ช่องโหว่ที่ Media Upload Endpoint ตั้งแต่ 26 พ.ย. และมีลูกค้าบางส่วนได้รับผลกระทบ บริษัทแจ้งผู้ที่พบหลักฐานโดยตรงแล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Acronis Backup Plugin ถูกใช้โจมตีเพื่อเปิดเผยข้อมูลสำคัญ",
+                    "text": "GL.iNet ยืนยัน Malware และคำสั่งไม่ได้รับอนุญาตบนอุปกรณ์ GoodCloud บางส่วน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Acronis ยืนยันการโจมตีแบบจำกัดเป้าหมายต่อ CVE-2026-87887 และ CISA เพิ่มช่องโหว่เข้าสู่ Known Exploited Vulnerabilities Catalog",
+                    "text": "ผู้ผลิตยืนยันว่า GoodCloud ถูกใช้ส่งคำสั่งไม่ได้รับอนุญาตไปยัง Router และ KVM บางส่วน พบ Malware บนอุปกรณ์บางเครื่อง และเผยแพร่ Firmware กับแนวทางกู้คืนแล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "เว็บไซต์ทางการ G.SKILL ถูกแทรกแซงเพื่อแจกจ่ายโปรแกรมติดตั้งมี Backdoor",
+                    "text": "Monash IVF ยืนยันการเข้าถึงข้อมูลโดยไม่ได้รับอนุญาตผ่านสองช่องทาง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ลิงก์ดาวน์โหลดจากเว็บไซต์ทางการนำไปยังโปรแกรมติดตั้งที่มี Backdoor สร้างความเสี่ยงต่อผู้ใช้ที่ดาวน์โหลด Utility จากช่องทางดังกล่าว",
+                    "text": "Monash IVF ระบุว่าพบการเข้าถึงข้อมูลที่มีนัยสำคัญผ่าน Social Engineering และช่องโหว่เว็บไซต์ ขณะที่คลินิก ห้องปฏิบัติการ และการรักษายังดำเนินงานตามปกติ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,117 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 6",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "Woolworths เปิดเผยเหตุข้อมูลลูกค้าราว 14 ล้านรายการถูกเข้าถึง",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "Woolworths ระบุว่าฐานข้อมูลซึ่งมีข้อมูลลูกค้าประมาณ 14 ล้านรายการถูกเข้าถึง โดยไม่กระทบรหัสผ่านหรือข้อมูลบัตรชำระเงิน",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 7",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "DoorDash ยืนยันผู้โจมตีใช้ AI Automation ช่วยขโมยข้อมูลลูกค้า",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "DoorDash ยืนยันว่าผู้โจมตีใช้ AI Automation เจาะช่องโหว่และเข้าถึงข้อมูลติดต่อบางส่วน แต่ไม่กระทบรหัสผ่านหรือข้อมูลบัตรเต็มรูปแบบ",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-05/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
                     }
                   }
                 ]
