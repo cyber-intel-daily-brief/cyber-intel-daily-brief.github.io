@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261206-0700",
+  "report_id": "CIB-20261207-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 6 ธ.ค. 2569 (รอบ 07:00 น.)\n5 เหตุการณ์สำคัญ | Critical 2 | High 3\nTop 3: Azure APIM Active Exploitation · PingIDM Active Exploitation · Mixpanel Security Incident"
+        "text": "Cyber Intel Daily Brief — 7 ธ.ค. 2569 (รอบ 07:00 น.)\n6 เหตุการณ์สำคัญ | Critical 1 | High 5\nTop 3: LiteLLM Enterprise Proxy · Principal Financial Incident · HKICPA Data Breach"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 6 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 7 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Azure API Management ถูกใช้โจมตีผ่านช่องโหว่สิทธิ์จัดการระบบ",
+                    "text": "LiteLLM Enterprise Proxy มีช่องโหว่อ่านไฟล์โดยไม่ต้องยืนยันตัวตน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CISA เพิ่ม CVE-2026-139934 เข้าสู่ KEV หลังยืนยันการใช้โจมตี ช่องโหว่เปิดทางให้ผู้โจมตีระยะไกลที่ไม่ผ่านการยืนยันตัวตนดำเนินการด้านบริหารบน APIM Classic ได้",
+                    "text": "CVE-2026-145672 ได้คะแนน CVSS v4 10.0 ผู้โจมตีระยะไกลอาจอ่านไฟล์ในเครื่องและนำ Master Key หรือ Provider API Key ออกไปได้ในระบบ Enterprise Proxy ที่ได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
                     }
                   }
                 ]
@@ -73,11 +73,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 2",
+                    "text": "HIGH · 2",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "PingIDM สองช่องโหว่ถูกใช้โจมตีเพื่อยกระดับสิทธิ์และควบคุมระบบ",
+                    "text": "Principal Financial ปิดระบบทั้งหมดหลังพบกิจกรรมน่าสงสัย",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CISA ยืนยันการใช้ CVE-2026-80325 และ CVE-2026-80326 ในการโจมตี ซึ่งอาจนำไปสู่การรันสคริปต์หรือข้ามการควบคุมสิทธิ์ในระบบบริหารตัวตน",
+                    "text": "Principal นำระบบทั้งหมดออฟไลน์เพื่อควบคุมเหตุการณ์และทยอยกู้คืนบริการ โดยประกาศว่ายังไม่พบผลกระทบต่อข้อมูลหรือบัญชีลูกค้า แต่ผู้ใช้บางส่วนอาจพบความล่าช้า",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Mixpanel แจ้งเหตุโจมตีผ่านช่องโหว่ซอฟต์แวร์ Open-source ภายนอก",
+                    "text": "BDMS ยืนยันโรงพยาบาลในเครือบางแห่งถูกโจมตีทางไซเบอร์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Mixpanel ระบุว่าผู้โจมตีเริ่มใช้ช่องโหว่ที่ Media Upload Endpoint ตั้งแต่ 26 พ.ย. และมีลูกค้าบางส่วนได้รับผลกระทบ บริษัทแจ้งผู้ที่พบหลักฐานโดยตรงแล้ว",
+                    "text": "ผลตรวจเบื้องต้นระบุว่าข้อมูลติดต่อ เช่น ชื่อ โทรศัพท์ อีเมล และที่อยู่อาจถูกเข้าถึง ขณะที่บริษัทแจ้งว่าไม่พบการเข้าถึงเวชระเบียน บัตรเครดิต หรือข้อมูลการเงิน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "GL.iNet ยืนยัน Malware และคำสั่งไม่ได้รับอนุญาตบนอุปกรณ์ GoodCloud บางส่วน",
+                    "text": "HKICPA แจ้งข้อมูลสมาชิกประมาณ 110,000 รายถูกเข้าถึง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ผู้ผลิตยืนยันว่า GoodCloud ถูกใช้ส่งคำสั่งไม่ได้รับอนุญาตไปยัง Router และ KVM บางส่วน พบ Malware บนอุปกรณ์บางเครื่อง และเผยแพร่ Firmware กับแนวทางกู้คืนแล้ว",
+                    "text": "ผู้โจมตีเข้าถึงข้อมูลสมาชิกปัจจุบัน อดีตสมาชิก และสมาชิกนักศึกษาประมาณ 110,000 ราย ซึ่งรวมชื่อ เลขเอกสารระบุตัวตน ที่อยู่ โทรศัพท์ และอีเมล",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Monash IVF ยืนยันการเข้าถึงข้อมูลโดยไม่ได้รับอนุญาตผ่านสองช่องทาง",
+                    "text": "Manulife Hong Kong พบการเข้าถึงแอปพลิเคชันภายในโดยไม่ได้รับอนุญาต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Monash IVF ระบุว่าพบการเข้าถึงข้อมูลที่มีนัยสำคัญผ่าน Social Engineering และช่องโหว่เว็บไซต์ ขณะที่คลินิก ห้องปฏิบัติการ และการรักษายังดำเนินงานตามปกติ",
+                    "text": "เหตุการณ์กระทบแอปพลิเคชันแยกส่วนที่มีข้อมูลลูกค้าและตัวแทนบางราย บริษัทระบุว่าไม่มีรหัสผ่านรั่วและระบบหลักยังให้บริการตามปกติ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-06/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 6",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "FBI เตือนกรอบงาน AI ถูกใช้ทำการโจมตีอัตโนมัติในวงกว้าง",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "FBI ระบุว่าผู้คุกคามกำลังใช้ระบบอย่าง SI/AI และ ARTEX เพื่อทำ Reconnaissance และโจมตีระบบภาครัฐกับเอกชนแบบอัตโนมัติ พร้อมแนะนำการควบคุม Machine Credential และลด Exposure",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
                     }
                   }
                 ]
