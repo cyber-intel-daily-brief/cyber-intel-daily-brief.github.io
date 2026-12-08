@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261207-0700",
+  "report_id": "CIB-20261208-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 7 ธ.ค. 2569 (รอบ 07:00 น.)\n6 เหตุการณ์สำคัญ | Critical 1 | High 5\nTop 3: LiteLLM Enterprise Proxy · Principal Financial Incident · HKICPA Data Breach"
+        "text": "Cyber Intel Daily Brief — 8 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Exchange Zero-day · HashiCorp CI Incident · TeamViewer RCE Chain"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 7 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 8 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "LiteLLM Enterprise Proxy มีช่องโหว่อ่านไฟล์โดยไม่ต้องยืนยันตัวตน",
+                    "text": "Microsoft Exchange Server zero-day ถูกใช้โจมตีและยังไม่มีแพตช์ถาวร",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-145672 ได้คะแนน CVSS v4 10.0 ผู้โจมตีระยะไกลอาจอ่านไฟล์ในเครื่องและนำ Master Key หรือ Provider API Key ออกไปได้ในระบบ Enterprise Proxy ที่ได้รับผลกระทบ",
+                    "text": "Microsoft ยืนยันการใช้ CVE-2026-145693 ในการโจมตี ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนอาจส่งอีเมลเฉพาะเพื่อรันสคริปต์ในเซสชัน OWA และอ่านหรือส่งอีเมลในนามผู้ใช้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
                     }
                   }
                 ]
@@ -73,11 +73,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 2",
+                    "text": "CRITICAL · 2",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Principal Financial ปิดระบบทั้งหมดหลังพบกิจกรรมน่าสงสัย",
+                    "text": "HashiCorp ตรวจสอบการเข้าถึงระบบ CI และ Credential สำหรับเผยแพร่ซอฟต์แวร์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Principal นำระบบทั้งหมดออฟไลน์เพื่อควบคุมเหตุการณ์และทยอยกู้คืนบริการ โดยประกาศว่ายังไม่พบผลกระทบต่อข้อมูลหรือบัญชีลูกค้า แต่ผู้ใช้บางส่วนอาจพบความล่าช้า",
+                    "text": "HashiCorp พบกิจกรรมน่าสงสัยในระบบ CI และกำลังตรวจ Credential ที่ใช้ Build, Signing และ Distribution พร้อมจำกัดการออกซอฟต์แวร์ใหม่ชั่วคราว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 3",
+                    "text": "CRITICAL · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "BDMS ยืนยันโรงพยาบาลในเครือบางแห่งถูกโจมตีทางไซเบอร์",
+                    "text": "TeamViewer แก้ช่องโหว่ RCE แบบลูกโซ่ระดับ CVSS 10",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ผลตรวจเบื้องต้นระบุว่าข้อมูลติดต่อ เช่น ชื่อ โทรศัพท์ อีเมล และที่อยู่อาจถูกเข้าถึง ขณะที่บริษัทแจ้งว่าไม่พบการเข้าถึงเวชระเบียน บัตรเครดิต หรือข้อมูลการเงิน",
+                    "text": "CVE-2026-125690 อาจเปิดทางให้ผู้โจมตีรันโค้ดผ่านเครือข่ายบน TeamViewer Client ที่ได้รับผลกระทบ ผู้ผลิตมีรุ่นแก้ไขสำหรับแพลตฟอร์มที่รองรับและยังไม่พบหลักฐานการใช้โจมตี",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HKICPA แจ้งข้อมูลสมาชิกประมาณ 110,000 รายถูกเข้าถึง",
+                    "text": "Transnet กู้คืนระบบท่าเรือ NAVIS หลัง Malware กระทบห้าสถานีตู้สินค้า",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ผู้โจมตีเข้าถึงข้อมูลสมาชิกปัจจุบัน อดีตสมาชิก และสมาชิกนักศึกษาประมาณ 110,000 ราย ซึ่งรวมชื่อ เลขเอกสารระบุตัวตน ที่อยู่ โทรศัพท์ และอีเมล",
+                    "text": "Malware ทำให้ Transnet แยกระบบ NAVIS และกระทบสถานีตู้สินค้าห้าแห่งทั่วแอฟริกาใต้ ปัจจุบันกู้ระบบสำเร็จและทยอยคืนบริการ โดยผลประเมินเบื้องต้นไม่พบข้อมูลถูกละเมิด",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Manulife Hong Kong พบการเข้าถึงแอปพลิเคชันภายในโดยไม่ได้รับอนุญาต",
+                    "text": "LG Energy Solution หยุดสายการผลิตทั่วโลกชั่วคราวหลังพบ Cyberattack",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "เหตุการณ์กระทบแอปพลิเคชันแยกส่วนที่มีข้อมูลลูกค้าและตัวแทนบางราย บริษัทระบุว่าไม่มีรหัสผ่านรั่วและระบบหลักยังให้บริการตามปกติ",
+                    "text": "ผู้ผลิตแบตเตอรี่หยุดระบบเครือข่ายและการผลิตทั่วโลกเชิงป้องกัน ก่อนทยอยเปิดโรงงานหลังตรวจความปลอดภัย ขอบเขตความเสียหายและข้อมูลที่อาจได้รับผลกระทบยังอยู่ระหว่างสอบสวน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "FBI เตือนกรอบงาน AI ถูกใช้ทำการโจมตีอัตโนมัติในวงกว้าง",
+                    "text": "CrowdStrike เผยแคมเปญใช้ LLM ช่วยเจาะ Apereo CAS และขโมย TOTP Secret",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "FBI ระบุว่าผู้คุกคามกำลังใช้ระบบอย่าง SI/AI และ ARTEX เพื่อทำ Reconnaissance และโจมตีระบบภาครัฐกับเอกชนแบบอัตโนมัติ พร้อมแนะนำการควบคุม Machine Credential และลด Exposure",
+                    "text": "ผู้คุกคามไม่ทราบฝ่ายใช้ LLM ช่วยดำเนินการโจมตี Apereo CAS สามครั้งและปรับวิธีตามสภาพแวดล้อม โดยหนึ่งเหตุการณ์มีการดึง TOTP Secret ประมาณ 9,000 รายการ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-07/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 7",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "NHN Cloud ยืนยัน Hypervisor ถูกเข้าถึงและติดตั้ง Malware",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "NHN Cloud ระบุว่าผู้โจมตีภายนอกเข้าถึงบริการ Cloud และติดตั้ง Malware บน Hypervisor บางส่วน พบการสื่อสารจาก Customer Instance บางรายการ แต่ยังไม่ยืนยันการนำข้อมูลส่วนบุคคลออกไป",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
                     }
                   }
                 ]
