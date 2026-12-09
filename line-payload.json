@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261208-0700",
+  "report_id": "CIB-20261209-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 8 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Exchange Zero-day · HashiCorp CI Incident · TeamViewer RCE Chain"
+        "text": "Cyber Intel Daily Brief — 9 ธ.ค. 2569 (รอบ 07:00 น.)\n6 เหตุการณ์สำคัญ | Critical 3 | High 3\nTop 3: Microsoft Patch Tuesday · Australia Post Data Breach · Apache Submarine Auth Bypass"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 8 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 9 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Microsoft Exchange Server zero-day ถูกใช้โจมตีและยังไม่มีแพตช์ถาวร",
+                    "text": "Microsoft ออก Patch Tuesday แก้ 1,541 ช่องโหว่ พร้อมรายการที่ตรวจพบการใช้โจมตี",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Microsoft ยืนยันการใช้ CVE-2026-145693 ในการโจมตี ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนอาจส่งอีเมลเฉพาะเพื่อรันสคริปต์ในเซสชัน OWA และอ่านหรือส่งอีเมลในนามผู้ใช้",
+                    "text": "Microsoft เผยแพร่อัปเดตความปลอดภัยเดือนธันวาคม โดยรายการทางการระบุช่องโหว่หลายรายการที่ตรวจพบการใช้โจมตี องค์กรควรเร่งติดตั้งแพตช์และตรวจสอบระบบที่เปิดรับอีเมลหรือเอกสารจากภายนอก",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HashiCorp ตรวจสอบการเข้าถึงระบบ CI และ Credential สำหรับเผยแพร่ซอฟต์แวร์",
+                    "text": "Australia Post แจ้งข้อมูลลูกค้าราว 5 ล้านรายและบุคลากร 335,000 รายถูกเข้าถึง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "HashiCorp พบกิจกรรมน่าสงสัยในระบบ CI และกำลังตรวจ Credential ที่ใช้ Build, Signing และ Distribution พร้อมจำกัดการออกซอฟต์แวร์ใหม่ชั่วคราว",
+                    "text": "Australia Post ยืนยันเหตุเข้าถึงข้อมูลโดยไม่ได้รับอนุญาต กระทบข้อมูลลูกค้าราว 5 ล้านรายและพนักงานปัจจุบันหรืออดีต 335,000 ราย เหตุถูกควบคุมแล้วและบริการยังดำเนินตามปกติ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "TeamViewer แก้ช่องโหว่ RCE แบบลูกโซ่ระดับ CVSS 10",
+                    "text": "Apache Submarine ทุกเวอร์ชันมีช่องโหว่ข้ามการยืนยันตัวตนและไม่มีแผนออกแพตช์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-125690 อาจเปิดทางให้ผู้โจมตีรันโค้ดผ่านเครือข่ายบน TeamViewer Client ที่ได้รับผลกระทบ ผู้ผลิตมีรุ่นแก้ไขสำหรับแพลตฟอร์มที่รองรับและยังไม่พบหลักฐานการใช้โจมตี",
+                    "text": "Apache เปิดเผย CVE-2026-129817 ซึ่งทำให้ข้ามกฎอนุญาตของ API ได้ กระทบ Apache Submarine ทุกเวอร์ชัน และโครงการที่ยุติแล้วไม่มีแผนออกเวอร์ชันแก้ไข",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Transnet กู้คืนระบบท่าเรือ NAVIS หลัง Malware กระทบห้าสถานีตู้สินค้า",
+                    "text": "Woolworths ปิดบริการออนไลน์และ Everyday Rewards ชั่วคราวหลังพบกิจกรรมผิดปกติเพิ่มเติม",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Malware ทำให้ Transnet แยกระบบ NAVIS และกระทบสถานีตู้สินค้าห้าแห่งทั่วแอฟริกาใต้ ปัจจุบันกู้ระบบสำเร็จและทยอยคืนบริการ โดยผลประเมินเบื้องต้นไม่พบข้อมูลถูกละเมิด",
+                    "text": "Woolworths Group แยกระบบที่ได้รับผลกระทบและปิดบริการซื้อสินค้าออนไลน์กับ Everyday Rewards ชั่วคราวในออสเตรเลียและนิวซีแลนด์ หลังพบกิจกรรมที่อาจไม่ได้รับอนุญาตเพิ่มเติม",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "LG Energy Solution หยุดสายการผลิตทั่วโลกชั่วคราวหลังพบ Cyberattack",
+                    "text": "Fortra เพิกถอน License Key ของ Cobalt Strike ทั้งหมดหลังเหตุความมั่นคงปลอดภัย",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ผู้ผลิตแบตเตอรี่หยุดระบบเครือข่ายและการผลิตทั่วโลกเชิงป้องกัน ก่อนทยอยเปิดโรงงานหลังตรวจความปลอดภัย ขอบเขตความเสียหายและข้อมูลที่อาจได้รับผลกระทบยังอยู่ระหว่างสอบสวน",
+                    "text": "Fortra ปิดเซิร์ฟเวอร์ดาวน์โหลด Cobalt Strike และเพิกถอน License Key ปัจจุบันทั้งหมด พร้อมออกเวอร์ชัน 4.13.1 ที่ไม่รับกุญแจเดิม ขณะการสอบสวนยังดำเนินอยู่",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CrowdStrike เผยแคมเปญใช้ LLM ช่วยเจาะ Apereo CAS และขโมย TOTP Secret",
+                    "text": "พบ LawfulRAT มัลแวร์ macOS ซ่อนการควบคุมระยะไกลผ่านหน้าจอเสมือน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ผู้คุกคามไม่ทราบฝ่ายใช้ LLM ช่วยดำเนินการโจมตี Apereo CAS สามครั้งและปรับวิธีตามสภาพแวดล้อม โดยหนึ่งเหตุการณ์มีการดึง TOTP Secret ประมาณ 9,000 รายการ",
+                    "text": "Jamf Threat Labs พบ LawfulRAT มัลแวร์ภาษา Rust ที่ปลอมเป็นเครื่องมือ TradingView สามารถขโมยข้อมูล ควบคุมเบราว์เซอร์ และซ่อนการทำงานผ่านหน้าจอเสมือน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,62 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 7",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "NHN Cloud ยืนยัน Hypervisor ถูกเข้าถึงและติดตั้ง Malware",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "NHN Cloud ระบุว่าผู้โจมตีภายนอกเข้าถึงบริการ Cloud และติดตั้ง Malware บน Hypervisor บางส่วน พบการสื่อสารจาก Customer Instance บางรายการ แต่ยังไม่ยืนยันการนำข้อมูลส่วนบุคคลออกไป",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-08/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
                     }
                   }
                 ]
