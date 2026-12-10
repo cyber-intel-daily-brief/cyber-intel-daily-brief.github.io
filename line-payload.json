@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261209-0700",
+  "report_id": "CIB-20261210-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 9 ธ.ค. 2569 (รอบ 07:00 น.)\n6 เหตุการณ์สำคัญ | Critical 3 | High 3\nTop 3: Microsoft Patch Tuesday · Australia Post Data Breach · Apache Submarine Auth Bypass"
+        "text": "Cyber Intel Daily Brief — 10 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: NemesIIS Active Exploitation · Ivanti ITSM RCE · SAP CVSS 10 Patches"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 9 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 10 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Microsoft ออก Patch Tuesday แก้ 1,541 ช่องโหว่ พร้อมรายการที่ตรวจพบการใช้โจมตี",
+                    "text": "หน่วยงานรัฐเตือน NemesIIS บน .NET Framework เริ่มมีรายงานการใช้โจมตี",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Microsoft เผยแพร่อัปเดตความปลอดภัยเดือนธันวาคม โดยรายการทางการระบุช่องโหว่หลายรายการที่ตรวจพบการใช้โจมตี องค์กรควรเร่งติดตั้งแพตช์และตรวจสอบระบบที่เปิดรับอีเมลหรือเอกสารจากภายนอก",
+                    "text": "CVE-2026-142748 เป็นช่องโหว่ RCE ระดับ CVSS 9.8 ใน ASP.NET บน .NET Framework ผู้โจมตีไม่ต้องยืนยันตัวตนและใช้คำขอ HTTP ที่สร้างขึ้นเฉพาะโจมตีเซิร์ฟเวอร์ IIS ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Australia Post แจ้งข้อมูลลูกค้าราว 5 ล้านรายและบุคลากร 335,000 รายถูกเข้าถึง",
+                    "text": "Ivanti แก้ช่องโหว่ RCE ระดับสูงสุดใน IT Service Management",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Australia Post ยืนยันเหตุเข้าถึงข้อมูลโดยไม่ได้รับอนุญาต กระทบข้อมูลลูกค้าราว 5 ล้านรายและพนักงานปัจจุบันหรืออดีต 335,000 ราย เหตุถูกควบคุมแล้วและบริการยังดำเนินตามปกติ",
+                    "text": "CVE-2026-126124 เปิดทางให้ผู้โจมตีจากระยะไกลที่ไม่ผ่านการยืนยันตัวตนรันโค้ดบน Ivanti ITSM ที่ยังไม่ได้ติดตั้งแพตช์ ผู้ผลิตระบุว่ายังไม่พบหลักฐานการใช้โจมตีจริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Apache Submarine ทุกเวอร์ชันมีช่องโหว่ข้ามการยืนยันตัวตนและไม่มีแผนออกแพตช์",
+                    "text": "SAP ออกแพตช์ช่องโหว่ CVSS 10 ใน Commerce Cloud และ Kyma API Gateway",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Apache เปิดเผย CVE-2026-129817 ซึ่งทำให้ข้ามกฎอนุญาตของ API ได้ กระทบ Apache Submarine ทุกเวอร์ชัน และโครงการที่ยุติแล้วไม่มีแผนออกเวอร์ชันแก้ไข",
+                    "text": "SAP Security Patch Day เดือนธันวาคมมีช่องโหว่ Critical สองรายการระดับ CVSS 10 ได้แก่ CVE-2026-120171 และ CVE-2026-120164 ซึ่งเกี่ยวข้องกับการขาดการตรวจสอบสิทธิ์หรือข้ามการอนุญาต",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Woolworths ปิดบริการออนไลน์และ Everyday Rewards ชั่วคราวหลังพบกิจกรรมผิดปกติเพิ่มเติม",
+                    "text": "IIS2Bleed อาจรั่ว web.config และนำไปสู่ RCE ในบางการตั้งค่า",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Woolworths Group แยกระบบที่ได้รับผลกระทบและปิดบริการซื้อสินค้าออนไลน์กับ Everyday Rewards ชั่วคราวในออสเตรเลียและนิวซีแลนด์ หลังพบกิจกรรมที่อาจไม่ได้รับอนุญาตเพิ่มเติม",
+                    "text": "CVE-2026-145705 เป็นช่องโหว่ Out-of-bounds Read ใน HTTP.sys ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนอาจอ่านหน่วยความจำและข้อมูลลับจาก IIS โดย Microsoft ระบุว่ายังไม่พบการใช้โจมตีจริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Fortra เพิกถอน License Key ของ Cobalt Strike ทั้งหมดหลังเหตุความมั่นคงปลอดภัย",
+                    "text": "ClickFix ใช้ OpenCode AI Agent และส่วนขยายเบราว์เซอร์ขโมยข้อมูล",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Fortra ปิดเซิร์ฟเวอร์ดาวน์โหลด Cobalt Strike และเพิกถอน License Key ปัจจุบันทั้งหมด พร้อมออกเวอร์ชัน 4.13.1 ที่ไม่รับกุญแจเดิม ขณะการสอบสวนยังดำเนินอยู่",
+                    "text": "Microsoft Threat Intelligence พบแคมเปญ ClickFix หลอกผู้ใช้คริปโทให้วางคำสั่ง PowerShell ผ่าน CAPTCHA ปลอม ก่อนติดตั้งส่วนขยายอันตรายและใช้ OpenCode ทำงานตาม Prompt ของผู้โจมตี",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "พบ LawfulRAT มัลแวร์ macOS ซ่อนการควบคุมระยะไกลผ่านหน้าจอเสมือน",
+                    "text": "Mozilla แก้ช่องโหว่ระดับ High ใน Firefox 162 และรุ่น ESR",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Jamf Threat Labs พบ LawfulRAT มัลแวร์ภาษา Rust ที่ปลอมเป็นเครื่องมือ TradingView สามารถขโมยข้อมูล ควบคุมเบราว์เซอร์ และซ่อนการทำงานผ่านหน้าจอเสมือน",
+                    "text": "Mozilla ออก Firefox 162 และ Firefox ESR รุ่นแก้ไขเพื่อปิดช่องโหว่หลายรายการ รวมถึง CVE-2026-147061 ซึ่งเป็น Use-after-free ที่อาจนำไปสู่การยกระดับสิทธิ์",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-09/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 7",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "Munich Re ทยอยกู้คืนบริการหลังปิดระบบที่เชื่อมต่ออินเทอร์เน็ตทั่วโลก",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Munich Re Group แจ้งว่ากำลังกู้คืนบริการแบบควบคุม หลังตรวจพบการโจมตีต่อบริษัทในเครือและปิดระบบที่เปิดสู่อินเทอร์เน็ตทั่วโลกเป็นมาตรการป้องกัน",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
                     }
                   }
                 ]
