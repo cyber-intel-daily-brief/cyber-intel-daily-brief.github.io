@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261210-0700",
+  "report_id": "CIB-20261211-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 10 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: NemesIIS Active Exploitation · Ivanti ITSM RCE · SAP CVSS 10 Patches"
+        "text": "Cyber Intel Daily Brief — 11 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 4 | High 3\nTop 3: Fortinet FortiManager · F5 BIG-IP APM · Cisco Secure Email Gateway"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 10 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 11 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "หน่วยงานรัฐเตือน NemesIIS บน .NET Framework เริ่มมีรายงานการใช้โจมตี",
+                    "text": "Fortinet เตือนช่องโหว่ FortiManager และ FortiAnalyzer ถูกใช้โจมตีจริง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-142748 เป็นช่องโหว่ RCE ระดับ CVSS 9.8 ใน ASP.NET บน .NET Framework ผู้โจมตีไม่ต้องยืนยันตัวตนและใช้คำขอ HTTP ที่สร้างขึ้นเฉพาะโจมตีเซิร์ฟเวอร์ IIS ได้",
+                    "text": "Fortinet เปิดเผยช่องโหว่ Improper Authentication ใน FortiManager และ FortiAnalyzer ซึ่งเปิดทางให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนส่งคำขอ HTTP หรือ HTTPS ที่สร้างขึ้นเฉพาะเพื่อรันคำสั่งโดยไม่ได้รับอนุญาต ผู้ผลิตยืนยันว่าพบการใช้ช่องโหว่นี้โจมตี FortiManager จริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-11/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Ivanti แก้ช่องโหว่ RCE ระดับสูงสุดใน IT Service Management",
+                    "text": "F5 BIG-IP APM มีช่องโหว่ RCE ที่ผู้ผลิตยืนยันการใช้โจมตี",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-126124 เปิดทางให้ผู้โจมตีจากระยะไกลที่ไม่ผ่านการยืนยันตัวตนรันโค้ดบน Ivanti ITSM ที่ยังไม่ได้ติดตั้งแพตช์ ผู้ผลิตระบุว่ายังไม่พบหลักฐานการใช้โจมตีจริง",
+                    "text": "F5 ระบุว่าเมื่อ BIG-IP APM เปิดใช้งานและตั้งค่า Virtual Desktop Infrastructure (VDI) profile คำขอบางรูปแบบอาจนำไปสู่ Remote Code Execution ผู้โจมตีจากระยะไกลที่ไม่ผ่านการยืนยันตัวตนอาจทำให้ Traffic Management Microkernel รันโค้ดที่ผู้โจมตีจัดเตรียมไว้ และผู้ผลิตยืนยันว่ามีการใช้โจมตีแล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-11/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "SAP ออกแพตช์ช่องโหว่ CVSS 10 ใน Commerce Cloud และ Kyma API Gateway",
+                    "text": "Cisco Secure Email Gateway ถูกโจมตีผ่านช่องโหว่รันคำสั่งสิทธิ์ root",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "SAP Security Patch Day เดือนธันวาคมมีช่องโหว่ Critical สองรายการระดับ CVSS 10 ได้แก่ CVE-2026-120171 และ CVE-2026-120164 ซึ่งเกี่ยวข้องกับการขาดการตรวจสอบสิทธิ์หรือข้ามการอนุญาต",
+                    "text": "Cisco เปิดเผยช่องโหว่ Code Injection ใน Anti-Spam engine ของ AsyncOS Software สำหรับ Secure Email Gateway ผู้โจมตีจากระยะไกลที่ไม่ผ่านการยืนยันตัวตนสามารถซ่อนโค้ดใน SMTP header ของอีเมลที่สร้างขึ้นเฉพาะ และ Cisco PSIRT ยืนยันว่าพบการใช้โจมตีในเดือนธันวาคม 2569",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-11/"
                     }
                   }
                 ]
@@ -183,11 +183,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 4",
+                    "text": "CRITICAL · 4",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "IIS2Bleed อาจรั่ว web.config และนำไปสู่ RCE ในบางการตั้งค่า",
+                    "text": "Apache แก้ช่องโหว่ Critical ใน HTTP/2 ที่อาจนำไปสู่ RCE",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-145705 เป็นช่องโหว่ Out-of-bounds Read ใน HTTP.sys ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนอาจอ่านหน่วยความจำและข้อมูลลับจาก IIS โดย Microsoft ระบุว่ายังไม่พบการใช้โจมตีจริง",
+                    "text": "Apache HTTP Server 2.4.72 แก้ช่องโหว่ Critical ใน mod_http2 ซึ่งกระทบรุ่น 2.4.17 ถึง 2.4.71 เมื่อเปิด HTTP/2 และตั้งค่าให้ทำ Reverse DNS lookup ของที่อยู่ Client เช่น Require host หรือ HostnameLookups On ผู้โจมตีจากระยะไกลอาจทำให้หน่วยความจำ Heap เสียหายและอาจนำไปสู่การรันโค้ด",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-11/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ClickFix ใช้ OpenCode AI Agent และส่วนขยายเบราว์เซอร์ขโมยข้อมูล",
+                    "text": "Changi Airport ตรวจพบข้อมูลผู้โดยสารประมาณ 1.7 ล้านรายถูกนำออก",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Microsoft Threat Intelligence พบแคมเปญ ClickFix หลอกผู้ใช้คริปโทให้วางคำสั่ง PowerShell ผ่าน CAPTCHA ปลอม ก่อนติดตั้งส่วนขยายอันตรายและใช้ OpenCode ทำงานตาม Prompt ของผู้โจมตี",
+                    "text": "Changi Airport Group ระบุว่าตรวจพบการเข้าถึง Cloud Environment ที่ใช้โฮสต์ระบบสนับสนุนโดยไม่ได้รับอนุญาต และข้อมูลที่เชื่อมโยงกับการจองเที่ยวบิน รวมถึงข้อมูลหนังสือเดินทางของผู้โดยสารประมาณ 1.7 ล้านรายถูกนำออก ระบบสำคัญของสนามบิน ระบบชำระเงิน และการปฏิบัติการบินไม่ได้รับผลกระทบตามถ้อยแถลงบริษัท",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-11/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Mozilla แก้ช่องโหว่ระดับ High ใน Firefox 162 และรุ่น ESR",
+                    "text": "Nestlé ยืนยันบุคคลภายนอกเข้าถึงข้อมูลพนักงาน ผู้บริโภค และคู่ค้า",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Mozilla ออก Firefox 162 และ Firefox ESR รุ่นแก้ไขเพื่อปิดช่องโหว่หลายรายการ รวมถึง CVE-2026-147061 ซึ่งเป็น Use-after-free ที่อาจนำไปสู่การยกระดับสิทธิ์",
+                    "text": "Nestlé ยืนยันว่าพบบุคคลภายนอกเข้าถึงข้อมูลบางส่วนของบริษัทโดยไม่ได้รับอนุญาต ซึ่งรวมถึงข้อมูลพนักงาน ข้อมูลผู้บริโภคบางส่วน และข้อมูลคู่ค้า บริษัทดำเนินการควบคุมเหตุการณ์และใช้ผู้เชี่ยวชาญภายนอกสนับสนุนการสอบสวน โดยระบุว่าการดำเนินธุรกิจและการให้บริการยังไม่ได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-11/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Munich Re ทยอยกู้คืนบริการหลังปิดระบบที่เชื่อมต่ออินเทอร์เน็ตทั่วโลก",
+                    "text": "เหตุไซเบอร์กระทบระบบประกันการว่างงานหลายรัฐของสหรัฐฯ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Munich Re Group แจ้งว่ากำลังกู้คืนบริการแบบควบคุม หลังตรวจพบการโจมตีต่อบริษัทในเครือและปิดระบบที่เปิดสู่อินเทอร์เน็ตทั่วโลกเป็นมาตรการป้องกัน",
+                    "text": "Texas Workforce Commission และ Maryland ยืนยันเหตุด้านไซเบอร์ที่ทำให้ระบบประกันการว่างงานบางส่วนหยุดให้บริการ ขณะที่รายงานข่าวระบุว่าระบบในอย่างน้อย 17 รัฐได้รับผลกระทบและ 7 รัฐนำระบบออกจากเครือข่าย กระทรวงแรงงานสหรัฐฯ เปิดการสอบสวนทางอาญา ส่วนรายละเอียดผู้โจมตีและความเชื่อมโยงระหว่างทุกเหตุการณ์ยังไม่ได้รับการยืนยัน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-10/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-11/"
                     }
                   }
                 ]
