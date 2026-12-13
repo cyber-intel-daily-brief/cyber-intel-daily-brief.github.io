@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261212-0700",
+  "report_id": "CIB-20261213-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 12 ธ.ค. 2569 (รอบ 07:00 น.)\n6 เหตุการณ์สำคัญ | Critical 2 | High 4\nTop 3: IIS Emergency Patch · PLUME CASTLE · PAN-OS SAML"
+        "text": "Cyber Intel Daily Brief — 13 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 2 | High 5\nTop 3: Maryland BEACON · APEXX Airlines · UKAEA Incident"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 12 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 13 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Microsoft ออกแพตช์ฉุกเฉิน IIS Zero-day ที่ถูกใช้โจมตีจริง",
+                    "text": "รัฐแมริแลนด์ประกาศภาวะฉุกเฉินหลังระบบสวัสดิการว่างงานเผชิญเหตุไซเบอร์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Microsoft ออกอัปเดตนอกกำหนดสำหรับช่องโหว่ Improper Resolution of Path Equivalence ใน Internet Information Services บน Windows และ Windows Server ผู้โจมตีจากระยะไกลที่ไม่ผ่านการยืนยันตัวตนอาจเข้าถึงฟังก์ชันที่ถูกป้องกัน เปิดเผยข้อมูล ทำให้บริการหยุดชะงัก หรือรันโค้ดได้ โดย Microsoft และหน่วยงาน CERT ยืนยันว่ามีการใช้โจมตีจริง",
+                    "text": "รัฐแมริแลนด์ประกาศภาวะฉุกเฉินเพื่อตอบสนองต่อเหตุการณ์ไซเบอร์ที่กระทบระบบประกันการว่างงาน BEACON ซึ่งยังถูกปิดชั่วคราวระหว่างการสอบสวนและเพิ่มมาตรการป้องกัน โดยมีการประสานหน่วยงานรัฐและกำลังไซเบอร์ของ Maryland National Guard",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-12/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Google เปิดเผย PLUME CASTLE ใช้ SharePoint Zero-day และ Bootkit บน NetScaler",
+                    "text": "เหตุที่ APEXX กระทบข้อมูลผู้โดยสารของสายการบินหลายแห่ง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Google Threat Intelligence Group และ Mandiant เปิดเผยปฏิบัติการจารกรรมไซเบอร์ของกลุ่มที่ติดตามในชื่อ PLUME CASTLE ซึ่งใช้ CVE-2026-56164 กับ SharePoint ก่อนมีแพตช์ และใช้ FLASHHILL Bootkit บน Citrix NetScaler รวมถึง COLDSTART แบบ Memory-only บน Windows เพื่อคงการเข้าถึงและลดร่องรอยบนดิสก์",
+                    "text": "APEXX ผู้ให้บริการชำระเงินยืนยันเหตุการณ์ด้านความมั่นคงปลอดภัยในบางส่วนของระบบและระบุว่าควบคุมเหตุแล้ว Ryanair แจ้งว่าผู้โดยสารประมาณ 500,000 รายได้รับผลกระทบจากข้อมูลชื่อ ข้อมูลติดต่อ และหมายเลขอ้างอิงการจอง โดยระบบของ Ryanair และข้อมูลการชำระเงินไม่ถูกกระทบตามที่บริษัทแจ้ง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-12/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Palo Alto Networks เตือนช่องโหว่ SAML ใน PAN-OS ถูกใช้โจมตี",
+                    "text": "UKAEA ปิดบริการ Microsoft บางส่วนหลังเหตุการณ์ไซเบอร์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Palo Alto Networks เปิดเผยช่องโหว่ Improper Signature Validation ในฟังก์ชัน SAML authentication ของ PAN-OS และ Prisma Access ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนอาจส่ง SAML Response ที่สร้างขึ้นเฉพาะเพื่อทำให้บริการหยุดชะงัก หรือทำให้ Firewall ส่งคำขอที่ไม่ได้รับอนุญาตไปยังบริการภายใน ผู้ผลิตและหน่วยงาน CERT ระบุว่ามีการใช้โจมตีจริง",
+                    "text": "UK Atomic Energy Authority ยืนยันเหตุการณ์ด้านความมั่นคงปลอดภัยไซเบอร์และปิดบริการ Microsoft บางส่วนเป็นมาตรการป้องกัน หน่วยงานระบุว่าพื้นที่ปฏิบัติการและกิจกรรมทั้งหมดปลอดภัย พร้อมดำเนินการกู้คืนแบบเป็นขั้นตอนร่วมกับ National Cyber Security Centre และผู้เชี่ยวชาญภายนอก",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-12/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "GitHub สรุปเหตุเดือนพฤษภาคม กระทบ Internal Repository ประมาณ 4,300 รายการ",
+                    "text": "กระทรวงมหาดไทยเช็กตัดระบบทะเบียนหลังตรวจพบการโจมตีไซเบอร์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "GitHub เผยผลสอบสวนฉบับสมบูรณ์ของเหตุเดือนพฤษภาคม 2569 ซึ่งเริ่มจาก GitHub CLI OAuth token บนเครื่องพนักงานที่ได้รับผลกระทบจากส่วนขยาย Nx Console รุ่นอันตราย ผู้โจมตีคัดลอก Internal Repository ประมาณ 4,300 รายการและรัน GitHub Actions โดยไม่ได้รับอนุญาตใน 11 Repository เพื่อดึง Secret ที่ Workflow เข้าถึงได้",
+                    "text": "กระทรวงมหาดไทยสาธารณรัฐเช็กตัดการเชื่อมต่อระบบสารสนเทศเชิงป้องกันหลังตรวจพบการโจมตีไซเบอร์ โดยกระทบระบบทะเบียนทางปกครองและบริการดิจิทัลที่เกี่ยวข้อง เช่น หนังสือเดินทาง บัตรประจำตัว Citizen Portal และ Czech POINT บางส่วน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-12/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "รัฐสภาสหรัฐฯ เปิดเผยเหตุ FBI Recruitment Portal กระทบข้อมูลอย่างน้อย 100,000 ราย",
+                    "text": "EVE Online เปิดเผย Credential ภายในถูกใช้เข้าถึงข้อมูลบัญชีจำนวนมาก",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "คณะกรรมาธิการตุลาการสภาผู้แทนราษฎรสหรัฐฯ ระบุโดยอ้างการเปิดเผยของ FBI ต่อรัฐสภาว่า เหตุเจาะระบบ Recruitment Portal เมื่อเดือนกันยายนกระทบข้อมูลส่วนบุคคลอย่างน้อย 100,000 ราย รวมถึงข้อมูลที่เกี่ยวข้องกับบุคลากรทำเนียบขาว ผู้พิพากษารัฐบาลกลาง และเจ้าหน้าที่รัฐสภา โดยจำนวนสุดท้ายอาจสูงกว่านี้",
+                    "text": "Fenris Creations เปิดเผยว่าบุคคลภายนอกได้ Credential ภายในของบริการเข้าสู่ระบบจากเว็บไซต์หนึ่งและใช้เก็บข้อมูลบัญชี EVE Online และ EVE Vanguard ในวงกว้าง ข้อมูลที่เกี่ยวข้องรวมอีเมล ชื่อบัญชี และชื่อตัวละครของบัญชีส่วนใหญ่ รวมถึงชื่อจริงและวันเกิดของบางบัญชี",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-12/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Intel เปิดเผย Etherscape เส้นทาง VM Escape ผ่าน Network Accelerator",
+                    "text": "Deloitte แจ้งเหตุเข้าถึงข้อมูลเงินเดือนบุคลากรสหรัฐฯ โดยไม่ได้รับอนุญาต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ทีม Intel INT31 เปิดเผย Etherscape ซึ่งเป็นแนวทางโจมตี Virtualized Accelerator Control Plane ผ่าน SR-IOV ผู้โจมตีที่ควบคุม Guest VM สามารถส่งคำสั่งที่สร้างขึ้นเฉพาะผ่าน Virtual Network Interface เพื่อหลุดจาก VM และรันโค้ดด้วยสิทธิ์ Host Kernel โดยงานค้นหา Variant พบช่องโหว่ระดับ High และ Critical มากกว่า 25 รายการ",
+                    "text": "Deloitte แจ้งว่าเหตุเมื่อ 21 กันยายน 2569 เปิดให้บุคคลภายนอกเข้าถึงข้อมูลภายในบางส่วนที่เกี่ยวข้องกับบันทึกเงินเดือนของบุคลากรสหรัฐฯ โดยไม่ได้รับอนุญาต บริษัทระบุว่าไม่กระทบลูกค้าหรือระบบของลูกค้า และออกหนังสือแจ้งผู้ได้รับผลกระทบเมื่อ 11 ธันวาคม",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-12/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 7",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "Image-Line แก้ช่องโหว่รันโค้ดจากไฟล์โครงการ FL Studio",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Image-Line แก้ช่องโหว่ Code Execution ในตัวแปลผล Bitmap ที่ใช้ร่วมกันโดยปลั๊กอินของ FL Studio การเปิดไฟล์โครงการ .flp หรือ .zip ที่สร้างขึ้นเฉพาะใน FL Studio ตั้งแต่รุ่น 2.7 ถึง 2026.1 อาจทำให้รันโค้ดบนเครื่องได้ โดยแก้ไขในรุ่น 2026.2 ขึ้นไป",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
                     }
                   }
                 ]
