@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261213-0700",
+  "report_id": "CIB-20261214-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 13 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 2 | High 5\nTop 3: Maryland BEACON · APEXX Airlines · UKAEA Incident"
+        "text": "Cyber Intel Daily Brief — 14 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Woolworths Impact · Ledger Taproot · French Treasury"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 13 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 14 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "รัฐแมริแลนด์ประกาศภาวะฉุกเฉินหลังระบบสวัสดิการว่างงานเผชิญเหตุไซเบอร์",
+                    "text": "Woolworths ประเมินผลกระทบ 180 ล้านดอลลาร์ออสเตรเลียจากเหตุไซเบอร์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "รัฐแมริแลนด์ประกาศภาวะฉุกเฉินเพื่อตอบสนองต่อเหตุการณ์ไซเบอร์ที่กระทบระบบประกันการว่างงาน BEACON ซึ่งยังถูกปิดชั่วคราวระหว่างการสอบสวนและเพิ่มมาตรการป้องกัน โดยมีการประสานหน่วยงานรัฐและกำลังไซเบอร์ของ Maryland National Guard",
+                    "text": "Woolworths Group ประเมินผลกระทบทางการเงินประมาณ 180 ล้านดอลลาร์ออสเตรเลีย หลังเหตุไซเบอร์ทำให้ต้องปิดระบบบางส่วน รวมถึงบริการสั่งซื้อออนไลน์ และกระทบระบบภายในกับห่วงโซ่อุปทาน บริษัทระบุว่ายังไม่สามารถกำหนดเวลาฟื้นฟูบริการทั้งหมดได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "เหตุที่ APEXX กระทบข้อมูลผู้โดยสารของสายการบินหลายแห่ง",
+                    "text": "Ledger เตือนผู้ใช้ Bitcoin Taproot ย้ายสินทรัพย์หลังพบความเสี่ยงต่อ Private Key",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "APEXX ผู้ให้บริการชำระเงินยืนยันเหตุการณ์ด้านความมั่นคงปลอดภัยในบางส่วนของระบบและระบุว่าควบคุมเหตุแล้ว Ryanair แจ้งว่าผู้โดยสารประมาณ 500,000 รายได้รับผลกระทบจากข้อมูลชื่อ ข้อมูลติดต่อ และหมายเลขอ้างอิงการจอง โดยระบบของ Ryanair และข้อมูลการชำระเงินไม่ถูกกระทบตามที่บริษัทแจ้ง",
+                    "text": "Ledger แจ้งว่าบัญชี Bitcoin Taproot ที่เคยส่ง Bitcoin ด้วยแอป Ledger Bitcoin รุ่นเก่ากว่า 2.6.0 อาจมีความเสี่ยง และแนะนำให้อัปเดตแอปก่อนย้ายสินทรัพย์ไปยังบัญชีหรือ Seed ใหม่ โดย Secret Recovery Phrase ไม่ได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 3",
+                    "text": "CRITICAL · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "UKAEA ปิดบริการ Microsoft บางส่วนหลังเหตุการณ์ไซเบอร์",
+                    "text": "กระทรวงเศรษฐกิจฝรั่งเศสยืนยันระบบ DG Trésor ถูกเจาะผ่านช่องโหว่ Microsoft",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "UK Atomic Energy Authority ยืนยันเหตุการณ์ด้านความมั่นคงปลอดภัยไซเบอร์และปิดบริการ Microsoft บางส่วนเป็นมาตรการป้องกัน หน่วยงานระบุว่าพื้นที่ปฏิบัติการและกิจกรรมทั้งหมดปลอดภัย พร้อมดำเนินการกู้คืนแบบเป็นขั้นตอนร่วมกับ National Cyber Security Centre และผู้เชี่ยวชาญภายนอก",
+                    "text": "กระทรวงเศรษฐกิจและการคลังฝรั่งเศสยืนยันว่า ผู้ประสงค์ร้ายใช้ช่องโหว่ระดับวิกฤตที่เพิ่งเปิดเผยในแอปพลิเคชัน Microsoft เพื่อเข้าถึงระบบสารสนเทศของ Direction générale du Trésor ในคืนวันที่ 9–10 ธันวาคม และมีการปิดบริการบางส่วนเชิงป้องกันระหว่างการสอบสวน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "กระทรวงมหาดไทยเช็กตัดระบบทะเบียนหลังตรวจพบการโจมตีไซเบอร์",
+                    "text": "Origin Energy ตรวจสอบเหตุเข้าถึงระบบลูกค้า 1Bill โดยไม่ได้รับอนุญาต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "กระทรวงมหาดไทยสาธารณรัฐเช็กตัดการเชื่อมต่อระบบสารสนเทศเชิงป้องกันหลังตรวจพบการโจมตีไซเบอร์ โดยกระทบระบบทะเบียนทางปกครองและบริการดิจิทัลที่เกี่ยวข้อง เช่น หนังสือเดินทาง บัตรประจำตัว Citizen Portal และ Czech POINT บางส่วน",
+                    "text": "Origin Energy แจ้งต่อตลาดหลักทรัพย์ออสเตรเลียว่า กำลังสอบสวนการเข้าถึงระบบลูกค้าของ 1Bill ซึ่งเป็นบริษัทย่อยด้านจัดการค่าใช้จ่ายครัวเรือนโดยไม่ได้รับอนุญาต เหตุถูกพบระหว่างการทดสอบความปลอดภัยและบริษัทปิดระบบดังกล่าวเป็นมาตรการป้องกัน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "EVE Online เปิดเผย Credential ภายในถูกใช้เข้าถึงข้อมูลบัญชีจำนวนมาก",
+                    "text": "Volexity เปิดเผย StormBamboo ใช้เหตุอุทกภัยเนปาล–ทิเบตเป็นเหยื่อล่อ Phishing",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Fenris Creations เปิดเผยว่าบุคคลภายนอกได้ Credential ภายในของบริการเข้าสู่ระบบจากเว็บไซต์หนึ่งและใช้เก็บข้อมูลบัญชี EVE Online และ EVE Vanguard ในวงกว้าง ข้อมูลที่เกี่ยวข้องรวมอีเมล ชื่อบัญชี และชื่อตัวละครของบัญชีส่วนใหญ่ รวมถึงชื่อจริงและวันเกิดของบางบัญชี",
+                    "text": "Volexity เปิดเผยแคมเปญ Spear Phishing ที่ติดตามในชื่อ StormBamboo ใช้บัญชีอีเมลของหน่วยงานรัฐบาลท้องถิ่นเนปาลที่ถูกยึดครอง ส่งข้อความเกี่ยวกับผู้สูญหายจากอุทกภัยไปยังเป้าหมายมากกว่า 200 ราย โดยไฟล์แนบถูกใช้ส่ง HEADACHE loader และ Sliver implant",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Deloitte แจ้งเหตุเข้าถึงข้อมูลเงินเดือนบุคลากรสหรัฐฯ โดยไม่ได้รับอนุญาต",
+                    "text": "Cegedim ยืนยันข้อมูลถูกนำออกจากระบบ Ticketing ที่ใช้ Ivanti ITSM",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Deloitte แจ้งว่าเหตุเมื่อ 21 กันยายน 2569 เปิดให้บุคคลภายนอกเข้าถึงข้อมูลภายในบางส่วนที่เกี่ยวข้องกับบันทึกเงินเดือนของบุคลากรสหรัฐฯ โดยไม่ได้รับอนุญาต บริษัทระบุว่าไม่กระทบลูกค้าหรือระบบของลูกค้า และออกหนังสือแจ้งผู้ได้รับผลกระทบเมื่อ 11 ธันวาคม",
+                    "text": "Cegedim เปิดเผยว่าแอปพลิเคชัน Ivanti ITSM ที่ใช้ให้บริการ Ticketing แก่ลูกค้า Cegedim Outsourcing บางส่วนถูกโจมตีและมีการนำข้อมูลออก ขณะที่ทีมงานกำลังติดตั้งแพตช์ที่ผู้ผลิตเพิ่งเผยแพร่ บริษัทระบุว่าได้แยกระบบที่เกี่ยวข้องและเริ่มมาตรการตอบสนองแล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Image-Line แก้ช่องโหว่รันโค้ดจากไฟล์โครงการ FL Studio",
+                    "text": "LOT Polish Airlines แจ้งเหตุผู้ให้บริการระบบเคลมภายนอกถูกโจมตี",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Image-Line แก้ช่องโหว่ Code Execution ในตัวแปลผล Bitmap ที่ใช้ร่วมกันโดยปลั๊กอินของ FL Studio การเปิดไฟล์โครงการ .flp หรือ .zip ที่สร้างขึ้นเฉพาะใน FL Studio ตั้งแต่รุ่น 2.7 ถึง 2026.1 อาจทำให้รันโค้ดบนเครื่องได้ โดยแก้ไขในรุ่น 2026.2 ขึ้นไป",
+                    "text": "Polish Aviation Group ยืนยันว่าผู้ให้บริการภายนอกซึ่งดูแลระบบเคลมของ LOT Polish Airlines ถูกโจมตี ผู้โจมตีใช้ข้อมูลรับรองที่ได้จากผู้ให้บริการเพื่อเข้าถึงข้อมูลบางส่วนของสายการบิน ระบบรักษาความปลอดภัยตรวจพบและปิดกั้นการเข้าถึง แต่มีข้อมูลบางส่วนถูกดาวน์โหลดก่อนหน้า",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-13/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
                     }
                   }
                 ]
