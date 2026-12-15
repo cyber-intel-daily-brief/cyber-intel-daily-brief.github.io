@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261214-0700",
+  "report_id": "CIB-20261215-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 14 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Woolworths Impact · Ledger Taproot · French Treasury"
+        "text": "Cyber Intel Daily Brief — 15 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Mailbird Supply Chain · Vite Active Exploitation · UK Energy Attribution"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 14 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 15 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Woolworths ประเมินผลกระทบ 180 ล้านดอลลาร์ออสเตรเลียจากเหตุไซเบอร์",
+                    "text": "Mailbird ยืนยันแพ็กเกจติดตั้ง Windows ถูกแก้ไขเพื่อฝังมัลแวร์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Woolworths Group ประเมินผลกระทบทางการเงินประมาณ 180 ล้านดอลลาร์ออสเตรเลีย หลังเหตุไซเบอร์ทำให้ต้องปิดระบบบางส่วน รวมถึงบริการสั่งซื้อออนไลน์ และกระทบระบบภายในกับห่วงโซ่อุปทาน บริษัทระบุว่ายังไม่สามารถกำหนดเวลาฟื้นฟูบริการทั้งหมดได้",
+                    "text": "Mailbird ยืนยันว่าแพ็กเกจติดตั้งและอัปเดต Mailbird Next for Windows รุ่น 4.38.2 บางส่วนถูกแก้ไขให้มีมัลแวร์ โดยทั้งไฟล์ปกติและไฟล์ที่ถูกแก้ไขใช้หมายเลขรุ่นเดียวกัน บริษัทออกรุ่น 4.39.1 เพื่อตรวจจับ แจ้งเตือน และลบองค์ประกอบที่พบแล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Ledger เตือนผู้ใช้ Bitcoin Taproot ย้ายสินทรัพย์หลังพบความเสี่ยงต่อ Private Key",
+                    "text": "ผู้โจมตีใช้ช่องโหว่ Vite ขโมย Credential ของ Claude Code, Codex และเครื่องมือ AI",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Ledger แจ้งว่าบัญชี Bitcoin Taproot ที่เคยส่ง Bitcoin ด้วยแอป Ledger Bitcoin รุ่นเก่ากว่า 2.6.0 อาจมีความเสี่ยง และแนะนำให้อัปเดตแอปก่อนย้ายสินทรัพย์ไปยังบัญชีหรือ Seed ใหม่ โดย Secret Recovery Phrase ไม่ได้รับผลกระทบ",
+                    "text": "Lupovis ตรวจพบการโจมตี Vite Development Server ที่เปิดให้เข้าถึงจากเครือข่าย โดยใช้ CVE-2026-140097 ติดตั้ง Implant เส้นทางซ่อน /_sw_rpc เพื่อขโมย Token และ Credential ของเครื่องมือ AI coding หลายรายการ ช่องโหว่เป็น Remote Code Execution โดยไม่ต้องยืนยันตัวตนและมีหลักฐานการโจมตีจริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "กระทรวงเศรษฐกิจฝรั่งเศสยืนยันระบบ DG Trésor ถูกเจาะผ่านช่องโหว่ Microsoft",
+                    "text": "สหราชอาณาจักรระบุ FSB Centre 16 อยู่เบื้องหลังเหตุโจมตีภาคพลังงาน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "กระทรวงเศรษฐกิจและการคลังฝรั่งเศสยืนยันว่า ผู้ประสงค์ร้ายใช้ช่องโหว่ระดับวิกฤตที่เพิ่งเปิดเผยในแอปพลิเคชัน Microsoft เพื่อเข้าถึงระบบสารสนเทศของ Direction générale du Trésor ในคืนวันที่ 9–10 ธันวาคม และมีการปิดบริการบางส่วนเชิงป้องกันระหว่างการสอบสวน",
+                    "text": "รัฐบาลสหราชอาณาจักรประเมินว่า FSB Centre 16 ของรัสเซียเกือบแน่นอนว่าอยู่เบื้องหลังการโจมตีทางไซเบอร์เชิงรุกต่อภาคพลังงานของประเทศเมื่อเดือนมิถุนายน 2569 และประกาศมาตรการคว่ำบาตรบุคคลที่เกี่ยวข้อง รัฐบาลระบุว่าเหตุมีผลกระทบจำกัดและไม่คุกคามความต่อเนื่องของพลังงาน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Origin Energy ตรวจสอบเหตุเข้าถึงระบบลูกค้า 1Bill โดยไม่ได้รับอนุญาต",
+                    "text": "SoftSeal ทำให้อีเมลปลอมผ่านการตรวจสอบ Microsoft 365 ก่อนถูกแก้ไข",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Origin Energy แจ้งต่อตลาดหลักทรัพย์ออสเตรเลียว่า กำลังสอบสวนการเข้าถึงระบบลูกค้าของ 1Bill ซึ่งเป็นบริษัทย่อยด้านจัดการค่าใช้จ่ายครัวเรือนโดยไม่ได้รับอนุญาต เหตุถูกพบระหว่างการทดสอบความปลอดภัยและบริษัทปิดระบบดังกล่าวเป็นมาตรการป้องกัน",
+                    "text": "Guardio เปิดเผยแคมเปญ SoftSeal ที่ใช้ Tenant ของ Microsoft 365 ส่งอีเมลปลอมเป็นมากกว่า 100 แบรนด์ โดยข้อความผ่าน SPF, DMARC และ ARC และถูกส่งถึงกล่องจดหมาย แคมเปญเริ่มตั้งแต่เดือนตุลาคม และ Microsoft แก้ไขปัญหาแบบนอกกำหนดการเมื่อ 6 ธันวาคม 2569",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Volexity เปิดเผย StormBamboo ใช้เหตุอุทกภัยเนปาล–ทิเบตเป็นเหยื่อล่อ Phishing",
+                    "text": "Europol และพันธมิตรสกัดเครือข่าย Akira ยึดหรือระงับกว่า 300 เซิร์ฟเวอร์และโดเมน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Volexity เปิดเผยแคมเปญ Spear Phishing ที่ติดตามในชื่อ StormBamboo ใช้บัญชีอีเมลของหน่วยงานรัฐบาลท้องถิ่นเนปาลที่ถูกยึดครอง ส่งข้อความเกี่ยวกับผู้สูญหายจากอุทกภัยไปยังเป้าหมายมากกว่า 200 ราย โดยไฟล์แนบถูกใช้ส่ง HEADACHE loader และ Sliver implant",
+                    "text": "Europol เปิดเผยปฏิบัติการร่วมหลายประเทศต่อเครือข่าย Akira ransomware ซึ่งนำไปสู่การจับกุมผู้ต้องสงสัยในโรมาเนีย การยึดหรือระงับโครงสร้างพื้นฐานกว่า 300 เซิร์ฟเวอร์และโดเมน และการยึดทรัพย์สินมากกว่า 3 ล้านยูโร ปฏิบัติการเกิดขึ้นเมื่อ 9 ธันวาคมและประกาศผลเมื่อ 14 ธันวาคม",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Cegedim ยืนยันข้อมูลถูกนำออกจากระบบ Ticketing ที่ใช้ Ivanti ITSM",
+                    "text": "RadNet เปิดเผยเหตุไซเบอร์หลายระลอกกระทบ eRAD และ DeepHealth",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Cegedim เปิดเผยว่าแอปพลิเคชัน Ivanti ITSM ที่ใช้ให้บริการ Ticketing แก่ลูกค้า Cegedim Outsourcing บางส่วนถูกโจมตีและมีการนำข้อมูลออก ขณะที่ทีมงานกำลังติดตั้งแพตช์ที่ผู้ผลิตเพิ่งเผยแพร่ บริษัทระบุว่าได้แยกระบบที่เกี่ยวข้องและเริ่มมาตรการตอบสนองแล้ว",
+                    "text": "RadNet แจ้งต่อ SEC ถึงเหตุไซเบอร์ในเดือนตุลาคม พฤศจิกายน และธันวาคม 2569 ครอบคลุมซอฟต์แวร์ eRAD รุ่นเก่า เซิร์ฟเวอร์เชื่อมต่อของผู้ให้บริการภายนอก และ Cloud Environment ของ DeepHealth บริษัทระบุว่ามีความเป็นไปได้ที่ข้อมูลผู้ป่วยถูกเปิดเผย และมาตรการควบคุมเหตุทำให้บริการบางส่วนหยุดชั่วคราว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "LOT Polish Airlines แจ้งเหตุผู้ให้บริการระบบเคลมภายนอกถูกโจมตี",
+                    "text": "HHS ระบุเหตุ MedCom กระทบข้อมูลสุขภาพของ 503,779 ราย",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Polish Aviation Group ยืนยันว่าผู้ให้บริการภายนอกซึ่งดูแลระบบเคลมของ LOT Polish Airlines ถูกโจมตี ผู้โจมตีใช้ข้อมูลรับรองที่ได้จากผู้ให้บริการเพื่อเข้าถึงข้อมูลบางส่วนของสายการบิน ระบบรักษาความปลอดภัยตรวจพบและปิดกั้นการเข้าถึง แต่มีข้อมูลบางส่วนถูกดาวน์โหลดก่อนหน้า",
+                    "text": "ฐานข้อมูลของ U.S. Department of Health and Human Services ระบุว่าเหตุ Hacking/IT Incident ของ MedCom Solutions กระทบ 503,779 ราย MedCom ชี้แจงว่าไฟล์ถูกนำออกจากเซิร์ฟเวอร์ที่โฮสต์และบริหารโดยอดีตผู้ให้บริการภายนอกระหว่าง 18–22 กันยายน 2568 และเครือข่ายภายในของ MedCom ไม่ได้ถูกเจาะ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-14/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
                     }
                   }
                 ]
