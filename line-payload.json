@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261215-0700",
+  "report_id": "CIB-20261216-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 15 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Mailbird Supply Chain · Vite Active Exploitation · UK Energy Attribution"
+        "text": "Cyber Intel Daily Brief — 16 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: DEUTZ SerDia Supply Chain · VMware vCenter KEV · ONLYOFFICE KEV"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 15 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 16 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Mailbird ยืนยันแพ็กเกจติดตั้ง Windows ถูกแก้ไขเพื่อฝังมัลแวร์",
+                    "text": "DEUTZ SerDia ถูกโจมตีผ่านช่องทางอัปเดต ส่งมัลแวร์ขโมยข้อมูลรับรอง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Mailbird ยืนยันว่าแพ็กเกจติดตั้งและอัปเดต Mailbird Next for Windows รุ่น 4.38.2 บางส่วนถูกแก้ไขให้มีมัลแวร์ โดยทั้งไฟล์ปกติและไฟล์ที่ถูกแก้ไขใช้หมายเลขรุ่นเดียวกัน บริษัทออกรุ่น 4.39.1 เพื่อตรวจจับ แจ้งเตือน และลบองค์ประกอบที่พบแล้ว",
+                    "text": "Microsoft Threat Intelligence เปิดเผยการโจมตี Supply-chain ต่อช่องทางอัปเดตของซอฟต์แวร์วินิจฉัยเครื่องยนต์ SerDia โดยตัวอัปเดตที่เชื่อถือได้ส่งองค์ประกอบมัลแวร์ไปยังอุปกรณ์มากกว่า 1,000 เครื่องในหลายร้อยองค์กร การโจมตีมุ่งเก็บข้อมูลรับรอง คุกกี้ กุญแจ SSH และข้อมูลเชื่อมต่อบริการต่าง ๆ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-16/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ผู้โจมตีใช้ช่องโหว่ Vite ขโมย Credential ของ Claude Code, Codex และเครื่องมือ AI",
+                    "text": "CISA เพิ่มช่องโหว่ VMware vCenter Authentication Bypass เข้า KEV",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Lupovis ตรวจพบการโจมตี Vite Development Server ที่เปิดให้เข้าถึงจากเครือข่าย โดยใช้ CVE-2026-140097 ติดตั้ง Implant เส้นทางซ่อน /_sw_rpc เพื่อขโมย Token และ Credential ของเครื่องมือ AI coding หลายรายการ ช่องโหว่เป็น Remote Code Execution โดยไม่ต้องยืนยันตัวตนและมีหลักฐานการโจมตีจริง",
+                    "text": "CISA เพิ่ม CVE-2026-123903 ของ Broadcom VMware vCenter Server เข้า Known Exploited Vulnerabilities Catalog เมื่อ 15 ธันวาคม 2569 หลังมีหลักฐานการนำไปใช้โจมตีจริง Broadcom ระบุว่าผู้โจมตีที่เข้าถึงเครือข่ายของ vCenter อาจข้ามการยืนยันตัวตนและเข้าถึงระบบโดยไม่ได้รับอนุญาต",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-16/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "สหราชอาณาจักรระบุ FSB Centre 16 อยู่เบื้องหลังเหตุโจมตีภาคพลังงาน",
+                    "text": "CISA เพิ่มช่องโหว่ ONLYOFFICE Workspace Remote Code Execution เข้า KEV",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "รัฐบาลสหราชอาณาจักรประเมินว่า FSB Centre 16 ของรัสเซียเกือบแน่นอนว่าอยู่เบื้องหลังการโจมตีทางไซเบอร์เชิงรุกต่อภาคพลังงานของประเทศเมื่อเดือนมิถุนายน 2569 และประกาศมาตรการคว่ำบาตรบุคคลที่เกี่ยวข้อง รัฐบาลระบุว่าเหตุมีผลกระทบจำกัดและไม่คุกคามความต่อเนื่องของพลังงาน",
+                    "text": "CISA เพิ่ม CVE-2026-142119 ของ ONLYOFFICE Workspace เข้า KEV เมื่อ 15 ธันวาคม 2569 โดยช่องโหว่กระทบการติดตั้ง Linux ที่ทำงานบน Mono และตรวจสอบความถูกต้องของ ViewState ไม่เพียงพอ ผู้โจมตีจากระยะไกลที่ไม่ต้องยืนยันตัวตนอาจสั่งคำสั่งด้วยสิทธิของบัญชีบริการ ONLYOFFICE",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-16/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "SoftSeal ทำให้อีเมลปลอมผ่านการตรวจสอบ Microsoft 365 ก่อนถูกแก้ไข",
+                    "text": "Hostile Harbor ยึดบัญชี Microsoft 365 และลงทะเบียน Authenticator ภายในไม่กี่วินาที",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Guardio เปิดเผยแคมเปญ SoftSeal ที่ใช้ Tenant ของ Microsoft 365 ส่งอีเมลปลอมเป็นมากกว่า 100 แบรนด์ โดยข้อความผ่าน SPF, DMARC และ ARC และถูกส่งถึงกล่องจดหมาย แคมเปญเริ่มตั้งแต่เดือนตุลาคม และ Microsoft แก้ไขปัญหาแบบนอกกำหนดการเมื่อ 6 ธันวาคม 2569",
+                    "text": "Huntress เปิดเผยชุด Phishing แบบ Adversary-in-the-Middle ชื่อ Hostile Harbor ซึ่งเชื่อมโยงกับการเข้าสู่ระบบสำเร็จกว่า 2,890 ครั้ง ครอบคลุม 286 Identity ใน 265 องค์กร เมื่อเหยื่ออนุมัติ MFA ชุดโจมตีจะลงทะเบียน Authenticator ของผู้โจมตีอัตโนมัติภายในเวลาประมาณ 18 วินาที",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-16/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Europol และพันธมิตรสกัดเครือข่าย Akira ยึดหรือระงับกว่า 300 เซิร์ฟเวอร์และโดเมน",
+                    "text": "Popup Maker ถูกโจมตีผ่าน Notification Feed เพื่อติดตั้ง Backdoor ใน WordPress",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Europol เปิดเผยปฏิบัติการร่วมหลายประเทศต่อเครือข่าย Akira ransomware ซึ่งนำไปสู่การจับกุมผู้ต้องสงสัยในโรมาเนีย การยึดหรือระงับโครงสร้างพื้นฐานกว่า 300 เซิร์ฟเวอร์และโดเมน และการยึดทรัพย์สินมากกว่า 3 ล้านยูโร ปฏิบัติการเกิดขึ้นเมื่อ 9 ธันวาคมและประกาศผลเมื่อ 14 ธันวาคม",
+                    "text": "Wordfence เปิดเผยว่า Notification Feed ที่ผู้ผลิตควบคุมและถูกเรียกใช้โดย Popup Maker รุ่นเก่าถูกฝัง JavaScript อันตราย เมื่อผู้ดูแลที่เข้าสู่ระบบเปิดหน้า wp-admin โค้ดสามารถใช้ Session ของผู้ดูแลเพื่อติดตั้งปลั๊กอินอันตรายและสร้างช่องทางเข้าถึงเว็บไซต์",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-16/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "RadNet เปิดเผยเหตุไซเบอร์หลายระลอกกระทบ eRAD และ DeepHealth",
+                    "text": "พบ Firefox Add-ons อันตราย 19 รายการ มุ่งขโมยข้อมูลธนาคารองค์กรในบราซิล",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "RadNet แจ้งต่อ SEC ถึงเหตุไซเบอร์ในเดือนตุลาคม พฤศจิกายน และธันวาคม 2569 ครอบคลุมซอฟต์แวร์ eRAD รุ่นเก่า เซิร์ฟเวอร์เชื่อมต่อของผู้ให้บริการภายนอก และ Cloud Environment ของ DeepHealth บริษัทระบุว่ามีความเป็นไปได้ที่ข้อมูลผู้ป่วยถูกเปิดเผย และมาตรการควบคุมเหตุทำให้บริการบางส่วนหยุดชั่วคราว",
+                    "text": "Socket ตรวจพบ Add-ons สำหรับ Firefox จำนวน 19 รายการที่ปลอมเป็นเครื่องมือวินิจฉัยและมุ่งขโมยรหัสผ่าน Session Cookie และรหัสแบบใช้ครั้งเดียวจากลูกค้าองค์กรของ Banco do Brasil ส่วนเสริมถูกเผยแพร่ผ่านบัญชีนักพัฒนาแบบใช้ทิ้ง 19 บัญชี รวม 89 รุ่นสาธารณะระหว่างเดือนกุมภาพันธ์ถึง 7 ธันวาคม 2569",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-16/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HHS ระบุเหตุ MedCom กระทบข้อมูลสุขภาพของ 503,779 ราย",
+                    "text": "Barnes & Noble แจ้งข้อมูลลูกค้ารั่วจากผู้ให้บริการ Yotpo",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ฐานข้อมูลของ U.S. Department of Health and Human Services ระบุว่าเหตุ Hacking/IT Incident ของ MedCom Solutions กระทบ 503,779 ราย MedCom ชี้แจงว่าไฟล์ถูกนำออกจากเซิร์ฟเวอร์ที่โฮสต์และบริหารโดยอดีตผู้ให้บริการภายนอกระหว่าง 18–22 กันยายน 2568 และเครือข่ายภายในของ MedCom ไม่ได้ถูกเจาะ",
+                    "text": "Barnes & Noble แจ้งลูกค้าว่าผู้ให้บริการระบบ Review และ Rating ชื่อ Yotpo ประสบเหตุข้อมูลรั่ว ส่งผลให้ชื่อ อีเมล รายละเอียดคำสั่งซื้อ และหมายเลขโทรศัพท์ในบางกรณีถูกเปิดเผย บริษัทระบุว่าข้อมูลการชำระเงินไม่รวมอยู่ในข้อมูลที่แบ่งปันกับผู้ให้บริการรายนี้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-15/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-16/"
                     }
                   }
                 ]
