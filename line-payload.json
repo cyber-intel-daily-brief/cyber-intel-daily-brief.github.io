@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261217-0700",
+  "report_id": "CIB-20261218-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 17 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Cisco ASA/FTD RCE · FortiWeb Active Exploitation · Oracle24Shell"
+        "text": "Cyber Intel Daily Brief — 18 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Drupal JSON:API · SAP NetWeaver SAML · PHP Critical Security Update"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 17 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 18 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Cisco ASA และ FTD ถูกโจมตีผ่านช่องโหว่ VPN Web Server ระดับ 10.0",
+                    "text": "Drupal JSON:API ถูกใช้โจมตีจริงเพื่อเข้าถึงข้อมูลที่ถูกจำกัด",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Cisco เปิดเผย CVE-2026-131524 ซึ่งเปิดทางให้ผู้โจมตีจากระยะไกลที่ไม่ต้องยืนยันตัวตนสั่งโค้ดด้วยสิทธิ root หรือทำให้อุปกรณ์หยุดทำงานได้ ช่องโหว่ถูกนำไปใช้โจมตีจริงตั้งแต่เดือนพฤศจิกายน 2569 และไม่มีวิธีแก้ชั่วคราว",
+                    "text": "Drupal ยืนยันว่า CVE-2026-154269 ใน Core JSON:API ถูกนำไปใช้โจมตีจริง ช่องโหว่เกิดจากการตรวจสอบสิทธิไม่เพียงพอและอาจเปิดเผยข้อมูลที่ควรถูกจำกัด โดยเว็บไซต์ที่ไม่ได้ติดตั้ง JSON:API ไม่ได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-17/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "FortiWeb ถูกโจมตีเพื่อสร้างบัญชีผู้ดูแลแฝงและเข้าถึงระบบภายใน",
+                    "text": "SAP NetWeaver SAML Authentication Bypass ถูกใช้โจมตีและเพิ่มเข้า CISA KEV",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "พบการใช้ CVE-2026-142383 ข้ามการยืนยันตัวตนของ FortiWeb เพื่อสร้างบัญชีผู้ดูแลแฝง ดาวน์โหลด Configuration และใช้ข้อมูลรับรองเข้าถึงแอปพลิเคชันภายใน การติดตั้ง Patch อย่างเดียวไม่ลบบัญชีที่ผู้โจมตีสร้างไว้ก่อนหน้า",
+                    "text": "CVE-2026-120017 เปิดทางให้ผู้โจมตีที่ไม่ต้องยืนยันตัวตนปลอม SAML Response และเข้าสู่ระบบเป็นผู้ใช้ ABAP รวมถึงบัญชีสิทธิสูงได้ มีรายงานการโจมตีจริงและ CISA เพิ่มช่องโหว่เข้า KEV เมื่อ 16 ธันวาคม",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-17/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Oracle Database มีช่องโหว่ Oracle24Shell เปิดทางยึด XML Database โดยไม่ต้องล็อกอิน",
+                    "text": "PHP ออก Security Update แก้ช่องโหว่ Critical รวมถึง RCE ใน Apache mod_php",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Oracle แก้ไข CVE-2026-127507 ใน XML Database ซึ่งผู้โจมตีที่เข้าถึงบริการ HTTPS สามารถโจมตีได้โดยไม่ต้องมีบัญชีและอาจยึดองค์ประกอบฐานข้อมูลได้ ยังไม่พบหลักฐานยืนยันว่าถูกนำไปใช้โจมตีจริง",
+                    "text": "PHP ออกรุ่นแก้ไขสำหรับ PHP 8.2–8.6 โดยมีช่องโหว่ Critical หลายรายการ รวม CVE-2026-151113 และ CVE-2026-150630 ที่อาจนำไปสู่การสั่งโค้ดบน Apache mod_php ภายใต้ Configuration เฉพาะ ยังไม่พบหลักฐานยืนยันการโจมตีจริงจากแหล่งอ้างอิง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-17/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "RandReaper ใช้ UEFI Wiper ทำลายเครื่องในองค์กรที่เชื่อมโยงระบบนิเวศความมั่นคงอิสราเอล",
+                    "text": "IIS2Bleed ถูกเพิ่มเข้า KEV หลังพบการโจมตีช่องโหว่ HTTP.sys",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ESET เปิดเผย RandReaper มัลแวร์ทำลายข้อมูลที่เขียนด้วย Rust และถูกใช้กับองค์กรก่อสร้างและผลิตอุปกรณ์ในอิสราเอล เป้าหมายคือทำให้ระบบไม่สามารถใช้งานได้ โดยยังไม่พบหลักฐานว่ามัลแวร์ข้าม Secure Boot ได้",
+                    "text": "CVE-2026-145705 เป็นช่องโหว่ Out-of-bounds Read ใน Windows HTTP.sys ที่อาจเปิดเผยหน่วยความจำจาก Process สิทธิสูง CISA เพิ่มช่องโหว่เข้า KEV เมื่อ 16 ธันวาคม หลังมีหลักฐานการโจมตีจริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-17/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Hostelworld แจ้งข้อมูลผู้จองและรายละเอียดที่พักรั่วไหล",
+                    "text": "Redis ถูกเจาะระบบพัฒนาและ CI/CD พร้อมข้อมูลสำรองลูกค้า 26 ฐานข้อมูลรั่ว",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Hostelworld แจ้งเหตุผู้ไม่ได้รับอนุญาตใช้จุดอ่อนในระบบเพื่อเข้าถึงชื่อ อีเมล หมายเลขโทรศัพท์ วันที่จอง และที่พักที่จอง บริษัทระบุว่าไม่รวมรหัสผ่านและข้อมูลการชำระเงิน แต่ข้อมูลดังกล่าวอาจถูกใช้สร้าง Phishing ที่น่าเชื่อถือ",
+                    "text": "Redis เปิดเผยว่าผู้โจมตีใช้ GitHub Token ที่ถูกขโมยเพิ่ม Workflow อันตรายใน Repository และเข้าถึงข้อมูลสำรอง 8.4 MB จากฐานข้อมูลระดับเริ่มต้น 26 ฐานข้อมูล บริษัทตรวจสอบเสร็จและยืนยันว่าไม่มี Redis Software หรือ Package ถูกแก้ไข",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-17/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "OMEGA แจ้งข้อมูลลูกค้าจากคำสั่งซื้อออนไลน์รั่วผ่านองค์ประกอบภายนอก",
+                    "text": "Booking.com แจ้งเหตุผู้ให้บริการยืนยันตัวตนภายนอกทำข้อมูลเอกสารประจำตัวรั่ว",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "OMEGA แจ้งว่าผู้โจมตีใช้ช่องโหว่ในโมดูลภายนอกที่เชื่อมร้านค้าออนไลน์กับผู้ให้บริการชำระเงิน ข้อมูลชื่อ อีเมล โทรศัพท์ และมูลค่าการซื้อบางรายการอาจถูกเข้าถึง แต่บริษัทระบุว่าไม่มีข้อมูลบัตร ธนาคาร หรือรหัสผ่าน",
+                    "text": "Booking.com แจ้งว่าผู้ให้บริการ Identity Verification ภายนอกถูกเจาะ อาจเปิดเผยข้อมูลและภาพจากเอกสารประจำตัวรวมถึงผลการตรวจสอบ บริษัทระบุว่าระบบของ Booking.com เองไม่ได้ถูกบุกรุก",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-17/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Resy ปิดบริการจองร้านอาหารชั่วคราวหลังตรวจพบกิจกรรมต้องสงสัย",
+                    "text": "ESET พบ GhostBroker และ DarkSwordBroker มุ่งควบคุมมือถือและขโมยข้อมูลกระเป๋าคริปโท",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Resy ตรวจพบกิจกรรมต้องสงสัยในระบบและปิดแอป เว็บไซต์ และ ResyOS ชั่วคราวเพื่อปกป้องลูกค้า เหตุการณ์กระทบการเข้าสู่ระบบ การจัดการบัญชี และการจอง ขณะที่รายละเอียดการเข้าถึงข้อมูลยังไม่ได้รับการยืนยัน",
+                    "text": "ESET พบ GhostBroker บน Android ที่รวม Exploit Profile 133 รายการเพื่อ Root และควบคุมหน้าจอ กับ DarkSwordBroker บน iOS ที่มุ่งเก็บ Keychain และข้อมูลจากแอปกระเป๋าคริปโทกว่า 150 รายการ ทั้งสองถูกเผยแพร่ผ่านแพลตฟอร์มลงทุนปลอม AuroraEx",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-17/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
                     }
                   }
                 ]
