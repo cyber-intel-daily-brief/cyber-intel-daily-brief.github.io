@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261218-0700",
+  "report_id": "CIB-20261219-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 18 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 3 | High 4\nTop 3: Drupal JSON:API · SAP NetWeaver SAML · PHP Critical Security Update"
+        "text": "Cyber Intel Daily Brief — 19 ธ.ค. 2569 (รอบ 07:00 น.)\n8 เหตุการณ์สำคัญ | Critical 5 | High 3\nTop 3: Barracuda ESG · SonicWall SMA 1000 · LiteLLM Proxy"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 18 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 19 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Drupal JSON:API ถูกใช้โจมตีจริงเพื่อเข้าถึงข้อมูลที่ถูกจำกัด",
+                    "text": "Barracuda ESG ถูกใช้โจมตีช่องโหว่ Command Injection ก่อนการยืนยันตัวตน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Drupal ยืนยันว่า CVE-2026-154269 ใน Core JSON:API ถูกนำไปใช้โจมตีจริง ช่องโหว่เกิดจากการตรวจสอบสิทธิไม่เพียงพอและอาจเปิดเผยข้อมูลที่ควรถูกจำกัด โดยเว็บไซต์ที่ไม่ได้ติดตั้ง JSON:API ไม่ได้รับผลกระทบ",
+                    "text": "Barracuda ยืนยันการโจมตี CVE-2026-151754 ใน Email Security Gateway ซึ่งอาจทำให้ผู้โจมตีที่เข้าถึง Web Interface สั่งคำสั่งด้วยสิทธิ root ติดตั้งไฟล์ถาวร และลบร่องรอยใน Log ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "SAP NetWeaver SAML Authentication Bypass ถูกใช้โจมตีและเพิ่มเข้า CISA KEV",
+                    "text": "SonicWall SMA 1000 มีช่องโหว่ Authentication Bypass ระดับ 9.8",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-120017 เปิดทางให้ผู้โจมตีที่ไม่ต้องยืนยันตัวตนปลอม SAML Response และเข้าสู่ระบบเป็นผู้ใช้ ABAP รวมถึงบัญชีสิทธิสูงได้ มีรายงานการโจมตีจริงและ CISA เพิ่มช่องโหว่เข้า KEV เมื่อ 16 ธันวาคม",
+                    "text": "CVE-2026-152654 เปิดทางให้ผู้โจมตีที่เข้าถึง Management Interface อ่าน Configuration และเปลี่ยนค่าความปลอดภัยได้ SonicWall รับทราบความพยายามโจมตีที่ต้องสงสัย แต่ยังไม่ยืนยันว่าลูกค้าได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "PHP ออก Security Update แก้ช่องโหว่ Critical รวมถึง RCE ใน Apache mod_php",
+                    "text": "LiteLLM Proxy มีช่องโหว่ยึดสิทธิผู้ดูแลและเปิดเผยกุญแจผู้ให้บริการ AI",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "PHP ออกรุ่นแก้ไขสำหรับ PHP 8.2–8.6 โดยมีช่องโหว่ Critical หลายรายการ รวม CVE-2026-151113 และ CVE-2026-150630 ที่อาจนำไปสู่การสั่งโค้ดบน Apache mod_php ภายใต้ Configuration เฉพาะ ยังไม่พบหลักฐานยืนยันการโจมตีจริงจากแหล่งอ้างอิง",
+                    "text": "LiteLLM เปิดเผยชุดช่องโหว่ Critical ที่อาจทำให้ผู้ถือ Virtual Key อ่าน Provider API Key และ Secret ภายใน Proxy หรือเข้าถึงเส้นทางยึดสิทธิ proxy_admin ได้ โดยยังไม่มี CVE และไม่พบข้อมูลยืนยันการโจมตีจริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
                     }
                   }
                 ]
@@ -183,11 +183,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 4",
+                    "text": "CRITICAL · 4",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "IIS2Bleed ถูกเพิ่มเข้า KEV หลังพบการโจมตีช่องโหว่ HTTP.sys",
+                    "text": "ServiceNow แก้ Sandbox Escape ใน AI Platform ที่อาจรันโค้ดโดยไม่ยืนยันตัวตน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-145705 เป็นช่องโหว่ Out-of-bounds Read ใน Windows HTTP.sys ที่อาจเปิดเผยหน่วยความจำจาก Process สิทธิสูง CISA เพิ่มช่องโหว่เข้า KEV เมื่อ 16 ธันวาคม หลังมีหลักฐานการโจมตีจริง",
+                    "text": "CVE-2026-138442 อาจให้ผู้โจมตีข้าม Script Sandbox และรันโค้ดบน Instance ได้ ServiceNow ระบุว่าไม่พบหลักฐานการใช้โจมตีและได้ติดตั้งการแก้ไขให้ Hosted Instance แล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
                     }
                   }
                 ]
@@ -238,11 +238,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 5",
+                    "text": "CRITICAL · 5",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Redis ถูกเจาะระบบพัฒนาและ CI/CD พร้อมข้อมูลสำรองลูกค้า 26 ฐานข้อมูลรั่ว",
+                    "text": "Broadcom ออกแพตช์ VMware แก้ช่องโหว่ VM Escape และ Code Execution",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Redis เปิดเผยว่าผู้โจมตีใช้ GitHub Token ที่ถูกขโมยเพิ่ม Workflow อันตรายใน Repository และเข้าถึงข้อมูลสำรอง 8.4 MB จากฐานข้อมูลระดับเริ่มต้น 26 ฐานข้อมูล บริษัทตรวจสอบเสร็จและยืนยันว่าไม่มี Redis Software หรือ Package ถูกแก้ไข",
+                    "text": "VMSA-2026-0012 ครอบคลุมช่องโหว่ 13 รายการใน VMware หลายผลิตภัณฑ์ โดย CVE-2026-149556 ระดับ 9.3 อาจให้ผู้มีสิทธิใน VM ที่เปิด 3D Acceleration รันโค้ดบน Host ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Booking.com แจ้งเหตุผู้ให้บริการยืนยันตัวตนภายนอกทำข้อมูลเอกสารประจำตัวรั่ว",
+                    "text": "1Password ระบุเหตุข้อมูลบัญชีลูกค้ารั่วเริ่มจากการสัมภาษณ์งานปลอม",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Booking.com แจ้งว่าผู้ให้บริการ Identity Verification ภายนอกถูกเจาะ อาจเปิดเผยข้อมูลและภาพจากเอกสารประจำตัวรวมถึงผลการตรวจสอบ บริษัทระบุว่าระบบของ Booking.com เองไม่ได้ถูกบุกรุก",
+                    "text": "ผู้โจมตีฝังโค้ดอันตรายใน Coding Challenge บนเครื่องส่วนตัวของนักพัฒนา ก่อนขโมย GitHub Token และส่งโค้ดที่เข้าถึงข้อมูลบัญชีลูกค้าบางส่วน โดยไม่พบหลักฐานว่า Vault Data หรือกุญแจเข้ารหัสถูกเข้าถึง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ESET พบ GhostBroker และ DarkSwordBroker มุ่งควบคุมมือถือและขโมยข้อมูลกระเป๋าคริปโท",
+                    "text": "Acronis ยืนยันการโจมตีช่องโหว่ยกระดับสิทธิใน Backup Plugin สำหรับ cPanel",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ESET พบ GhostBroker บน Android ที่รวม Exploit Profile 133 รายการเพื่อ Root และควบคุมหน้าจอ กับ DarkSwordBroker บน iOS ที่มุ่งเก็บ Keychain และข้อมูลจากแอปกระเป๋าคริปโทกว่า 150 รายการ ทั้งสองถูกเผยแพร่ผ่านแพลตฟอร์มลงทุนปลอม AuroraEx",
+                    "text": "Acronis ตรวจพบการโจมตีแบบจำกัดและเจาะจงต่อ CVE-2026-152070 และ CVE-2026-152079 ซึ่งอาจให้บัญชีสิทธิต่ำบน Hosting Server ยกระดับสิทธิผ่าน Plugin ได้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-18/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 8",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "Deloitte แจ้งเหตุข้อมูล Payroll บุคลากรสหรัฐฯ เกือบ 390,000 รายรั่ว",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "ผู้โจมตีเข้าถึงข้อมูล Payroll ภายในเมื่อ 21 กันยายน โดยข้อมูลอาจรวมชื่อ หมายเลขประกันสังคม วันเกิด ข้อมูลค่าตอบแทน และข้อมูลบัญชีการเงิน Deloitte ระบุว่าไม่พบหลักฐานการเผยแพร่หรือใช้ข้อมูลในทางผิด",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
                     }
                   }
                 ]
