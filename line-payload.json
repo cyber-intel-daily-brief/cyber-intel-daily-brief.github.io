@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261219-0700",
+  "report_id": "CIB-20261220-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 19 ธ.ค. 2569 (รอบ 07:00 น.)\n8 เหตุการณ์สำคัญ | Critical 5 | High 3\nTop 3: Barracuda ESG · SonicWall SMA 1000 · LiteLLM Proxy"
+        "text": "Cyber Intel Daily Brief — 20 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 1 | High 6\nTop 3: PingAM · Quest Diagnostics · Konami Style"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 19 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 20 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Barracuda ESG ถูกใช้โจมตีช่องโหว่ Command Injection ก่อนการยืนยันตัวตน",
+                    "text": "PingAM ถูกใช้โจมตีช่องโหว่ยกระดับสิทธิผ่าน Self-Service Registration",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Barracuda ยืนยันการโจมตี CVE-2026-151754 ใน Email Security Gateway ซึ่งอาจทำให้ผู้โจมตีที่เข้าถึง Web Interface สั่งคำสั่งด้วยสิทธิ root ติดตั้งไฟล์ถาวร และลบร่องรอยใน Log ได้",
+                    "text": "CISA เพิ่ม CVE-2026-133146 ใน KEV หลังยืนยันการใช้โจมตีจริง ช่องโหว่ใน PingAM แบบ Self-hosted ที่ยังไม่ Harden อาจให้ผู้โจมตีสร้างชื่อผู้ใช้ชนกับ Reserved Identity และได้สิทธิสูงชั่วคราว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-20/"
                     }
                   }
                 ]
@@ -73,11 +73,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 2",
+                    "text": "HIGH · 2",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "SonicWall SMA 1000 มีช่องโหว่ Authentication Bypass ระดับ 9.8",
+                    "text": "Quest Diagnostics ยืนยันข้อมูลผู้ป่วยประมาณ 2.45 ล้านรายได้รับผลกระทบ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-152654 เปิดทางให้ผู้โจมตีที่เข้าถึง Management Interface อ่าน Configuration และเปลี่ยนค่าความปลอดภัยได้ SonicWall รับทราบความพยายามโจมตีที่ต้องสงสัย แต่ยังไม่ยืนยันว่าลูกค้าได้รับผลกระทบ",
+                    "text": "Quest Diagnostics แจ้งต่อ SEC ว่าการเข้าถึงระบบ Quanum Lab Services Manager โดยไม่ได้รับอนุญาตกระทบประมาณ 2.45 ล้านราย และข้อมูลอาจรวมเลขประกันสังคม ผลตรวจ และข้อมูลประกันสุขภาพ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-20/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 3",
+                    "text": "HIGH · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "LiteLLM Proxy มีช่องโหว่ยึดสิทธิผู้ดูแลและเปิดเผยกุญแจผู้ให้บริการ AI",
+                    "text": "Konami Style แจ้งข้อมูลบัญชีสูงสุดราว 2.24 ล้านรายการอาจรั่วไหล",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "LiteLLM เปิดเผยชุดช่องโหว่ Critical ที่อาจทำให้ผู้ถือ Virtual Key อ่าน Provider API Key และ Secret ภายใน Proxy หรือเข้าถึงเส้นทางยึดสิทธิ proxy_admin ได้ โดยยังไม่มี CVE และไม่พบข้อมูลยืนยันการโจมตีจริง",
+                    "text": "Konami ระบุว่าเหตุเข้าถึง Konami Style โดยไม่ได้รับอนุญาตอาจกระทบข้อมูลลงทะเบียนสูงสุดราว 2.24 ล้านรายการและธุรกรรมจัดส่งราว 6 ล้านรายการ โดยไม่พบข้อมูลบัตรเครดิตรั่ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-20/"
                     }
                   }
                 ]
@@ -183,11 +183,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 4",
+                    "text": "HIGH · 4",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ServiceNow แก้ Sandbox Escape ใน AI Platform ที่อาจรันโค้ดโดยไม่ยืนยันตัวตน",
+                    "text": "Kmart Australia แจ้งข้อมูลลูกค้าถูกเข้าถึงผ่านผู้ให้บริการ Yotpo",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CVE-2026-138442 อาจให้ผู้โจมตีข้าม Script Sandbox และรันโค้ดบน Instance ได้ ServiceNow ระบุว่าไม่พบหลักฐานการใช้โจมตีและได้ติดตั้งการแก้ไขให้ Hosted Instance แล้ว",
+                    "text": "Kmart แจ้งว่าบุคคลที่ไม่ได้รับอนุญาตเข้าถึงชื่อ อีเมล หมายเลขคำสั่งซื้อ และรายการสินค้าผ่าน Yotpo โดยไม่ยืนยันจำนวนผู้ได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-20/"
                     }
                   }
                 ]
@@ -238,11 +238,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 5",
+                    "text": "HIGH · 5",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Broadcom ออกแพตช์ VMware แก้ช่องโหว่ VM Escape และ Code Execution",
+                    "text": "ผู้โจมตีโพสต์ “วิธีแก้” ปลอมใน GitHub Issue เพื่อหลอกให้รัน PowerShell",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "VMSA-2026-0012 ครอบคลุมช่องโหว่ 13 รายการใน VMware หลายผลิตภัณฑ์ โดย CVE-2026-149556 ระดับ 9.3 อาจให้ผู้มีสิทธิใน VM ที่เปิด 3D Acceleration รันโค้ดบน Host ได้",
+                    "text": "รายงานพบความคิดเห็นที่ปรับให้ตรงกับปัญหาใน GitHub Issue ของ OpenAI Codex, Anthropic Claude Code และโครงการอื่น เพื่อชักจูงผู้ใช้ Windows ให้รันคำสั่ง PowerShell ที่ติดตั้งมัลแวร์",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-20/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "1Password ระบุเหตุข้อมูลบัญชีลูกค้ารั่วเริ่มจากการสัมภาษณ์งานปลอม",
+                    "text": "Aldi Australia ยืนยันเหตุความปลอดภัยกระทบบางระบบภายในและระบบผู้ส่งมอบ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ผู้โจมตีฝังโค้ดอันตรายใน Coding Challenge บนเครื่องส่วนตัวของนักพัฒนา ก่อนขโมย GitHub Token และส่งโค้ดที่เข้าถึงข้อมูลบัญชีลูกค้าบางส่วน โดยไม่พบหลักฐานว่า Vault Data หรือกุญแจเข้ารหัสถูกเข้าถึง",
+                    "text": "Aldi Australia ระบุว่าบาง Internal Application และระบบผู้ส่งมอบวงจำกัดได้รับผลกระทบ แต่ Supply Chain ไม่หยุดชะงักและไม่มีข้อมูลลูกค้าได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-20/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Acronis ยืนยันการโจมตีช่องโหว่ยกระดับสิทธิใน Backup Plugin สำหรับ cPanel",
+                    "text": "นักวิจัยเผย Side Channel ใน 1Password Autofill ที่อาจอนุมานข้อมูลได้",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Acronis ตรวจพบการโจมตีแบบจำกัดและเจาะจงต่อ CVE-2026-152070 และ CVE-2026-152079 ซึ่งอาจให้บัญชีสิทธิต่ำบน Hosting Server ยกระดับสิทธิผ่าน Plugin ได้",
+                    "text": "นักวิจัย Terra ระบุว่าเว็บอาจวัดความสูงของ Autofill Menu เพื่ออนุมานชื่อ อีเมล และเลขบัตรบางส่วนเมื่อ Vault ปลดล็อก โดยบางข้อมูลได้รับการแก้ไขแล้วและยังไม่มีหลักฐานการใช้โจมตีจริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,62 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 8",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "Deloitte แจ้งเหตุข้อมูล Payroll บุคลากรสหรัฐฯ เกือบ 390,000 รายรั่ว",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "ผู้โจมตีเข้าถึงข้อมูล Payroll ภายในเมื่อ 21 กันยายน โดยข้อมูลอาจรวมชื่อ หมายเลขประกันสังคม วันเกิด ข้อมูลค่าตอบแทน และข้อมูลบัญชีการเงิน Deloitte ระบุว่าไม่พบหลักฐานการเผยแพร่หรือใช้ข้อมูลในทางผิด",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-19/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-20/"
                     }
                   }
                 ]
