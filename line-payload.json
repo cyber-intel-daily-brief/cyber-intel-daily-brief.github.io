@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261221-0700",
+  "report_id": "CIB-20261222-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 21 ธ.ค. 2569 (รอบ 07:00 น.)\n6 เหตุการณ์สำคัญ | Critical 1 | High 5\nTop 3: Mitel MiCollab/MiVB · Australia Home Affairs · Renfe"
+        "text": "Cyber Intel Daily Brief — 22 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 1 | High 6\nTop 3: Ivanti ITSM Cloud · USPS · Belgium SPF Finance"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 21 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 22 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Mitel ยืนยันช่องโหว่ MiCollab และ MiVB SVI 8 รายการถูกใช้โจมตีจริง",
+                    "text": "Ivanti ระงับ ITSM Cloud ทุก Environment หลังตรวจพบการเข้าถึงข้อมูล Credentials",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Mitel ยืนยันการใช้โจมตีจริงต่อช่องโหว่ 8 รายการใน MiCollab และ MiVoice Business SVI; CISA เพิ่มทั้งหมดใน KEV และกำหนดให้หน่วยงานสหรัฐฯ เร่งแก้ไขภายใน 21 ธันวาคม",
+                    "text": "Ivanti ระงับบริการ ITSM Cloud ทุก Environment เพื่อควบคุมเหตุ หลังพบกิจกรรมต้องสงสัยและยืนยันว่าฐานข้อมูลซึ่งเก็บ Credentials ที่ลูกค้าแบ่งปันกับระบบถูกเข้าถึง โดยมีรายงานว่า Credentials ที่เก็บได้ถูกนำไปใช้กับ Environment ของลูกค้าจำนวนจำกัด",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-21/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Australia Home Affairs ปิดบางแบบฟอร์มออนไลน์หลังตรวจพบ Cyber Incident",
+                    "text": "USPS ยืนยัน Cybersecurity Incident แต่ระบบหลักยังให้บริการตามปกติ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Department of Home Affairs ตรวจพบและควบคุมเหตุในระบบ Public-facing ที่รองรับงานเฉพาะส่วน ซึ่งไม่ใช่ระบบปฏิบัติการหลัก พร้อมนำบางแบบฟอร์มและ Portal ออฟไลน์ระหว่างสอบสวน",
+                    "text": "ไปรษณีย์สหรัฐฯ ยืนยันว่ากำลังสอบสวน ควบคุม และแก้ไข Cybersecurity Incident ภายหลังกลุ่มอาชญากรรมไซเบอร์อ้างว่าขโมยฐานข้อมูลหลายชุด อย่างไรก็ดี USPS ระบุว่ายังไม่พบข้อบ่งชี้ว่าเป็นการโจมตีในวงกว้างต่อระบบองค์กร และบริการยังใช้งานได้ตามปกติ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-21/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Renfe ยืนยันข้อมูลผู้ใช้ถูกนำออกจากระบบหลังตรวจพบการเข้าถึงโดยไม่ได้รับอนุญาต",
+                    "text": "หน่วยงานภาษีเบลเยียมแจ้งข้อมูลผู้เสียภาษีประมาณ 600,000 รายถูกขโมย",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Renfe ยืนยันการ Exfiltration ข้อมูลผู้ใช้เว็บไซต์ ซึ่งอาจรวมอีเมล โทรศัพท์ Password แบบ Hash และหมายเลขบัตรสมาชิก Más Renfe; ไม่พบข้อมูลบัตรเครดิตหรือเอกสารยืนยันตัวตนได้รับผลกระทบ",
+                    "text": "SPF Finance ของเบลเยียมยืนยันว่าเกิด Cyberattack และมีข้อมูลส่วนบุคคลถูกขโมย รายงานระบุว่ามีผู้ได้รับผลกระทบราว 600,000 ราย โดยข้อมูลส่วนใหญ่ประกอบด้วยชื่อและรหัสไปรษณีย์ และประมาณ 27,000 รายมีที่อยู่กับหมายเลขบัญชีธนาคารรวมอยู่ด้วย",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-21/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Eurostar แจ้งเหตุข้อมูลในแอปของผู้ให้บริการภายนอก",
+                    "text": "HIBP ยืนยันข้อมูลบัญชี Nestlé มากกว่า 1 ล้านรายการอยู่ในชุดข้อมูลรั่วไหล",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Eurostar ระบุว่าเกิด Data Security Incident ในแอปของ Supplier เมื่อ 17 ธันวาคม แต่ยืนยันว่าไม่มีข้อมูลชำระเงิน Passport หรือ Password ของลูกค้าได้รับผลกระทบ",
+                    "text": "Have I Been Pwned เพิ่มชุดข้อมูล Nestlé ที่ตรวจสอบแล้วเข้าสู่ฐานข้อมูลเมื่อ 20 ธันวาคม โดยระบุว่ามีอีเมลมากกว่า 1 ล้านรายการ พร้อมชื่อ ตำแหน่งงาน หมายเลขโทรศัพท์ นายจ้าง และข้อมูลพื้นที่ Nestlé ยืนยันก่อนหน้านี้ว่ามีบุคคลภายนอกเข้าถึงข้อมูลพนักงาน รวมถึงข้อมูลผู้บริโภคและคู่ค้าบางส่วน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-21/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "FreshBooks กู้บริการส่วนใหญ่หลังแยกระบบเพื่อตอบสนอง Security Threat",
+                    "text": "Cyberattack ต่อ LTT ทำให้เว็บไซต์รัฐบาลลิเบียบางส่วนเข้าถึงไม่ได้",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "FreshBooks ตรวจพบ Security Threat เมื่อ 17 ธันวาคมและนำระบบออฟไลน์เพื่อแยกความเสี่ยง; บริการส่วนใหญ่กลับมาแล้วและยังไม่พบหลักฐานว่าข้อมูลลูกค้าถูกเข้าถึง เข้ารหัส หรือนำออก",
+                    "text": "หน่วยงานลิเบียระบุว่าเซิร์ฟเวอร์ Hosting ของ Libya Telecommunications and Technology (LTT) ถูก Cyberattack เมื่อ 19 ธันวาคม ส่งผลให้เว็บไซต์รัฐบาลหลายแห่งเข้าถึงไม่ได้บางส่วน และมีการเปิดใช้แผนตอบสนองเหตุเพื่อควบคุมผลกระทบและฟื้นฟูบริการ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-21/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "พบแอปปลอมเลียนแบบ Meta Muse บน App Store เพื่อขโมย Facebook Session",
+                    "text": "Thread นำบริการบางส่วนออฟไลน์ระหว่างตอบสนอง Security Incident",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "นักวิจัยพบแอป iOS ปลอมที่แสดงตนเป็นเครื่องมือ AI/ธุรกิจ ก่อนสลับไปเปิด Facebook Login ภายในแอปเพื่อดัก Session หลังผู้ใช้ยืนยันตัวตน; รายงานระบุว่าแอปชุดนี้ถูกนำออกแล้ว",
+                    "text": "Thread ผู้ให้บริการ AI Service Desk สำหรับ MSP แจ้ง Security Incident และดำเนิน Emergency Maintenance โดยประสานทีมความปลอดภัยของแพลตฟอร์มที่เกี่ยวข้อง พร้อมแบ่งการกู้คืนเป็นระยะ บริการ Inbox, Messenger, Admin และบาง API อยู่ในสถานะขัดข้องตามหน้าสถานะในช่วงที่รายงาน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-21/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 7",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "Keycloak 26.8.4 แก้ไขช่องโหว่ด้าน Authentication และ Authorization หลายรายการ",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "โครงการ Keycloak เผยแพร่เวอร์ชัน 26.8.4 เมื่อ 21 ธันวาคม พร้อม Security Fix หลายรายการ ครอบคลุมการหลีกเลี่ยง Redirect URI Domain Allowlist, การบังคับใช้ PKCE ที่ไม่ครบถ้วน และการข้าม Required Action หรือกระบวนการตรวจสอบสถานะผู้ใช้ในบางเส้นทาง Login",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
                     }
                   }
                 ]
