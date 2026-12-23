@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261222-0700",
+  "report_id": "CIB-20261223-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 22 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 1 | High 6\nTop 3: Ivanti ITSM Cloud · USPS · Belgium SPF Finance"
+        "text": "Cyber Intel Daily Brief — 23 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 2 | High 5\nTop 3: PyMilvus Supply Chain · W3C Breach · Apple MobileBackup"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 22 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 23 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Ivanti ระงับ ITSM Cloud ทุก Environment หลังตรวจพบการเข้าถึงข้อมูล Credentials",
+                    "text": "PyMilvus 3.0.6 ถูกฝัง Credential Stealer ผ่าน Release Pipeline ทางการ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Ivanti ระงับบริการ ITSM Cloud ทุก Environment เพื่อควบคุมเหตุ หลังพบกิจกรรมต้องสงสัยและยืนยันว่าฐานข้อมูลซึ่งเก็บ Credentials ที่ลูกค้าแบ่งปันกับระบบถูกเข้าถึง โดยมีรายงานว่า Credentials ที่เก็บได้ถูกนำไปใช้กับ Environment ของลูกค้าจำนวนจำกัด",
+                    "text": "นักวิจัยหลายแห่งยืนยันว่า PyMilvus 3.0.6 ซึ่งเป็น Python SDK ทางการของ Milvus ถูกเผยแพร่ผ่าน Workflow ของโครงการพร้อมโค้ดขโมย Credentials โดย Payload ทำงานเมื่อโปรแกรม Import แพ็กเกจ และเวอร์ชันดังกล่าวถูกนำออกจาก PyPI หลังเผยแพร่ประมาณครึ่งชั่วโมง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
                     }
                   }
                 ]
@@ -73,11 +73,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 2",
+                    "text": "CRITICAL · 2",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "USPS ยืนยัน Cybersecurity Incident แต่ระบบหลักยังให้บริการตามปกติ",
+                    "text": "W3C ถูกบุกรุกผ่านช่องโหว่ Nu HTML Checker และรีเซ็ตรหัสผ่านทุกบัญชี",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ไปรษณีย์สหรัฐฯ ยืนยันว่ากำลังสอบสวน ควบคุม และแก้ไข Cybersecurity Incident ภายหลังกลุ่มอาชญากรรมไซเบอร์อ้างว่าขโมยฐานข้อมูลหลายชุด อย่างไรก็ดี USPS ระบุว่ายังไม่พบข้อบ่งชี้ว่าเป็นการโจมตีในวงกว้างต่อระบบองค์กร และบริการยังใช้งานได้ตามปกติ",
+                    "text": "W3C เปิดเผยว่าผู้โจมตีใช้ช่องโหว่ใน Nu HTML Checker ซึ่งให้บริการ HTML Validator เพื่อรันคำสั่งบนเซิร์ฟเวอร์เมื่อ 19 ธันวาคม ก่อนเคลื่อนย้ายไปยังระบบภายในด้วย SSH Key และ Password ที่พบระหว่างทาง การเข้าถึงดำเนินประมาณ 32 ชั่วโมงก่อนถูกตัดเมื่อ 20 ธันวาคม",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "หน่วยงานภาษีเบลเยียมแจ้งข้อมูลผู้เสียภาษีประมาณ 600,000 รายถูกขโมย",
+                    "text": "Apple แก้ CVE-2026-145459 ใน MobileBackup หลังมีรายงานการโจมตีเป้าหมายเฉพาะ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "SPF Finance ของเบลเยียมยืนยันว่าเกิด Cyberattack และมีข้อมูลส่วนบุคคลถูกขโมย รายงานระบุว่ามีผู้ได้รับผลกระทบราว 600,000 ราย โดยข้อมูลส่วนใหญ่ประกอบด้วยชื่อและรหัสไปรษณีย์ และประมาณ 27,000 รายมีที่อยู่กับหมายเลขบัญชีธนาคารรวมอยู่ด้วย",
+                    "text": "Apple เผยแพร่ iOS 27.3.1 และ iPadOS 27.3.1 เพื่อแก้ CVE-2026-145459 ใน MobileBackup ซึ่งการประมวลผล SQLite Database ที่สร้างขึ้นเป็นพิเศษอาจนำไปสู่ Arbitrary Code Execution บริษัทระบุว่าได้รับรายงานว่าช่องโหว่อาจถูกใช้ในการโจมตีที่มีความซับซ้อนสูงต่อบุคคลเป้าหมายเฉพาะบน iOS รุ่นก่อน 27.3",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIBP ยืนยันข้อมูลบัญชี Nestlé มากกว่า 1 ล้านรายการอยู่ในชุดข้อมูลรั่วไหล",
+                    "text": "Queensland Health แจ้งข้อมูลเกือบ 29,000 คนและ 6,800 ธุรกิจถูกเข้าถึงผ่าน MAPLE",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Have I Been Pwned เพิ่มชุดข้อมูล Nestlé ที่ตรวจสอบแล้วเข้าสู่ฐานข้อมูลเมื่อ 20 ธันวาคม โดยระบุว่ามีอีเมลมากกว่า 1 ล้านรายการ พร้อมชื่อ ตำแหน่งงาน หมายเลขโทรศัพท์ นายจ้าง และข้อมูลพื้นที่ Nestlé ยืนยันก่อนหน้านี้ว่ามีบุคคลภายนอกเข้าถึงข้อมูลพนักงาน รวมถึงข้อมูลผู้บริโภคและคู่ค้าบางส่วน",
+                    "text": "Queensland Health ระบุว่าผู้ไม่มีสิทธิเข้าถึง MAPLE ซึ่งเป็นแพลตฟอร์มภายนอกสำหรับงาน Licensing และ Regulatory Compliance ระหว่าง 7–10 ธันวาคม ข้อมูลเบื้องต้นระบุว่ามีบุคคล 28,965 รายและธุรกิจ 6,841 แห่งได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Cyberattack ต่อ LTT ทำให้เว็บไซต์รัฐบาลลิเบียบางส่วนเข้าถึงไม่ได้",
+                    "text": "DGT สเปนจำกัดบริการบางส่วนหลังเกิด Cybersecurity Incident",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "หน่วยงานลิเบียระบุว่าเซิร์ฟเวอร์ Hosting ของ Libya Telecommunications and Technology (LTT) ถูก Cyberattack เมื่อ 19 ธันวาคม ส่งผลให้เว็บไซต์รัฐบาลหลายแห่งเข้าถึงไม่ได้บางส่วน และมีการเปิดใช้แผนตอบสนองเหตุเพื่อควบคุมผลกระทบและฟื้นฟูบริการ",
+                    "text": "Dirección General de Tráfico (DGT) ของสเปนแจ้งว่า Cybersecurity Incident ทำให้บริการบางรายการอาจมีข้อจำกัดชั่วคราวหลายวัน หน่วยงานใช้มาตรการพิเศษเพื่อปกป้องระบบและข้อมูลประชาชน พร้อมประสาน CCN และศูนย์ปฏิบัติการความมั่นคงปลอดภัยไซเบอร์ของรัฐ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Thread นำบริการบางส่วนออฟไลน์ระหว่างตอบสนอง Security Incident",
+                    "text": "Sault Ste. Marie ยืนยันข้อมูลจาก Virtual City Hall ถูกนำออกและเซิร์ฟเวอร์ถูกเข้ารหัส",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Thread ผู้ให้บริการ AI Service Desk สำหรับ MSP แจ้ง Security Incident และดำเนิน Emergency Maintenance โดยประสานทีมความปลอดภัยของแพลตฟอร์มที่เกี่ยวข้อง พร้อมแบ่งการกู้คืนเป็นระยะ บริการ Inbox, Messenger, Admin และบาง API อยู่ในสถานะขัดข้องตามหน้าสถานะในช่วงที่รายงาน",
+                    "text": "เมือง Sault Ste. Marie ประเทศแคนาดาแจ้ง Cybersecurity Incident ต่อบริการ Virtual City Hall ด้านภาษีทรัพย์สิน หลังบุคคลภายนอกใช้ช่องโหว่ใน Microsoft Web Server ที่ให้บริการระบบดังกล่าว เมืองยืนยันว่ามีการเข้าถึงและนำข้อมูลส่วนบุคคลบางส่วนออก พร้อมพบข้อมูล Log ถูกเข้ารหัสและข้อความเรียกค่าไถ่บนเซิร์ฟเวอร์",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Keycloak 26.8.4 แก้ไขช่องโหว่ด้าน Authentication และ Authorization หลายรายการ",
+                    "text": "Yazio แจ้งข้อมูลผู้ใช้กว่า 26.5 ล้านบัญชีได้รับผลกระทบจากการเข้าถึงระบบวิเคราะห์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "โครงการ Keycloak เผยแพร่เวอร์ชัน 26.8.4 เมื่อ 21 ธันวาคม พร้อม Security Fix หลายรายการ ครอบคลุมการหลีกเลี่ยง Redirect URI Domain Allowlist, การบังคับใช้ PKCE ที่ไม่ครบถ้วน และการข้าม Required Action หรือกระบวนการตรวจสอบสถานะผู้ใช้ในบางเส้นทาง Login",
+                    "text": "Yazio เปิดเผยว่าบุคคลภายนอกใช้ Technical Credentials ที่ถูก Compromise เข้าถึง Internal Data Analytics Environment ในเดือนพฤศจิกายน เอกสารแจ้งหน่วยงานกำกับดูแลที่ถูกรายงานในช่วงล่าสุดระบุว่ามีผู้ใช้มากกว่า 26.5 ล้านบัญชีอาจได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-22/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
                     }
                   }
                 ]
