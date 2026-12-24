@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261223-0700",
+  "report_id": "CIB-20261224-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 23 ธ.ค. 2569 (รอบ 07:00 น.)\n7 เหตุการณ์สำคัญ | Critical 2 | High 5\nTop 3: PyMilvus Supply Chain · W3C Breach · Apple MobileBackup"
+        "text": "Cyber Intel Daily Brief — 24 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 2 | High 5\nTop 3: Quantum CatDV · Movable Type · DeskRAT บังกลาเทศ"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 23 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 24 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "PyMilvus 3.0.6 ถูกฝัง Credential Stealer ผ่าน Release Pipeline ทางการ",
+                    "text": "Quantum ยืนยันพบการโจมตี CatDV Server และแนะนำให้อัปเดตทันที",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "นักวิจัยหลายแห่งยืนยันว่า PyMilvus 3.0.6 ซึ่งเป็น Python SDK ทางการของ Milvus ถูกเผยแพร่ผ่าน Workflow ของโครงการพร้อมโค้ดขโมย Credentials โดย Payload ทำงานเมื่อโปรแกรม Import แพ็กเกจ และเวอร์ชันดังกล่าวถูกนำออกจาก PyPI หลังเผยแพร่ประมาณครึ่งชั่วโมง",
+                    "text": "Quantum ยืนยันว่าพบการโจมตีในระบบ CatDV Server 10.8.0 ของลูกค้ารายหนึ่ง และระบุว่าแก้ช่องโหว่แล้วในรุ่น 10.8.1 ต่อมาประกาศ CISA วันที่ 23 ธ.ค. ที่เผยแพร่ผ่านฟีดระบุการเพิ่ม CVE-2026-156441 และ CVE-2026-156442 เข้าบัญชีช่องโหว่ที่ถูกใช้โจมตีจริง (KEV)",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "W3C ถูกบุกรุกผ่านช่องโหว่ Nu HTML Checker และรีเซ็ตรหัสผ่านทุกบัญชี",
+                    "text": "Movable Type ออกแพตช์ หลังพบการใช้ช่องโหว่เปิดเผยข้อมูลจริง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "W3C เปิดเผยว่าผู้โจมตีใช้ช่องโหว่ใน Nu HTML Checker ซึ่งให้บริการ HTML Validator เพื่อรันคำสั่งบนเซิร์ฟเวอร์เมื่อ 19 ธันวาคม ก่อนเคลื่อนย้ายไปยังระบบภายในด้วย SSH Key และ Password ที่พบระหว่างทาง การเข้าถึงดำเนินประมาณ 32 ชั่วโมงก่อนถูกตัดเมื่อ 20 ธันวาคม",
+                    "text": "Six Apart ออกแพตช์เมื่อ 22 ธ.ค. และแจ้งผ่าน JVN ว่าพบการใช้ CVE-2026-144980 โจมตีจริง ประกาศ CISA วันที่ 23 ธ.ค. ที่เผยแพร่ผ่านฟีดระบุช่องโหว่นี้ในบัญชี KEV โดย JVN ยังระบุช่องโหว่แยกต่างหากที่อาจเปิดให้รันโค้ดจากระยะไกล แต่ไม่ได้ยืนยันการใช้ช่องโหว่รายการหลังโจมตีจริง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Apple แก้ CVE-2026-145459 ใน MobileBackup หลังมีรายงานการโจมตีเป้าหมายเฉพาะ",
+                    "text": "บังกลาเทศเตือนเอกสารราชการปลอมที่ใช้ในการรณรงค์แพร่มัลแวร์",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Apple เผยแพร่ iOS 27.3.1 และ iPadOS 27.3.1 เพื่อแก้ CVE-2026-145459 ใน MobileBackup ซึ่งการประมวลผล SQLite Database ที่สร้างขึ้นเป็นพิเศษอาจนำไปสู่ Arbitrary Code Execution บริษัทระบุว่าได้รับรายงานว่าช่องโหว่อาจถูกใช้ในการโจมตีที่มีความซับซ้อนสูงต่อบุคคลเป้าหมายเฉพาะบน iOS รุ่นก่อน 27.3",
+                    "text": "BGD e-GOV CIRT ออกคำเตือนวันที่ 23 ธ.ค. เกี่ยวกับไฟล์แนบที่ปลอมเป็นหนังสือราชการ เอกสารการทูต และเอกสารด้านกลาโหม เพื่อแพร่โปรแกรมควบคุม Windows ที่มีลักษณะคล้าย DeskRAT หน่วยงานระบุว่าหลักฐานที่พบยังไม่ยืนยันว่าหน่วยงานใดในบังกลาเทศติดมัลแวร์สำเร็จ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Queensland Health แจ้งข้อมูลเกือบ 29,000 คนและ 6,800 ธุรกิจถูกเข้าถึงผ่าน MAPLE",
+                    "text": "ผลสอบ Scylla Cloud พบการกลับเข้าระบบด้วยข้อมูลรับรองที่ขโมยไป",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Queensland Health ระบุว่าผู้ไม่มีสิทธิเข้าถึง MAPLE ซึ่งเป็นแพลตฟอร์มภายนอกสำหรับงาน Licensing และ Regulatory Compliance ระหว่าง 7–10 ธันวาคม ข้อมูลเบื้องต้นระบุว่ามีบุคคล 28,965 รายและธุรกิจ 6,841 แห่งได้รับผลกระทบ",
+                    "text": "NebuSec ผู้สอบสวนเหตุให้ ScyllaDB ระบุว่าผู้บุกรุกเข้าถึงส่วนควบคุมบริการและฐานข้อมูลลูกค้าบางส่วนในช่วง 16–19 ธ.ค. ผู้บุกรุกกลับเข้ามาระหว่างการควบคุมเหตุ ก่อนที่ ScyllaDB จะจำกัดสิทธิ์ของบัญชีคลาวด์ที่เกี่ยวข้อง ผลสอบเผยแพร่วันที่ 22 ธ.ค.",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "DGT สเปนจำกัดบริการบางส่วนหลังเกิด Cybersecurity Incident",
+                    "text": "Sansec พบสคริปต์จากผู้ให้บริการภายนอกถูกแก้ไขบนเว็บไซต์ชำระเงิน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Dirección General de Tráfico (DGT) ของสเปนแจ้งว่า Cybersecurity Incident ทำให้บริการบางรายการอาจมีข้อจำกัดชั่วคราวหลายวัน หน่วยงานใช้มาตรการพิเศษเพื่อปกป้องระบบและข้อมูลประชาชน พร้อมประสาน CCN และศูนย์ปฏิบัติการความมั่นคงปลอดภัยไซเบอร์ของรัฐ",
+                    "text": "Sansec รายงานว่าพบสคริปต์จากผู้ให้บริการภายนอกที่ถูกแก้ไขบนเว็บไซต์ Barnes & Noble และพบโค้ดดักข้อมูลบัตรในหน้าตะกร้าสินค้าของ DigiCert หลักฐานที่เผยแพร่ไม่ได้ยืนยันว่าทั้งสองแห่งมีข้อมูลบัตรรั่วไหลในขอบเขตเดียวกัน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Sault Ste. Marie ยืนยันข้อมูลจาก Virtual City Hall ถูกนำออกและเซิร์ฟเวอร์ถูกเข้ารหัส",
+                    "text": "Redis จำกัดการเข้าถึงที่เกิดจากข้อมูลรับรองซึ่งรั่วไหล",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "เมือง Sault Ste. Marie ประเทศแคนาดาแจ้ง Cybersecurity Incident ต่อบริการ Virtual City Hall ด้านภาษีทรัพย์สิน หลังบุคคลภายนอกใช้ช่องโหว่ใน Microsoft Web Server ที่ให้บริการระบบดังกล่าว เมืองยืนยันว่ามีการเข้าถึงและนำข้อมูลส่วนบุคคลบางส่วนออก พร้อมพบข้อมูล Log ถูกเข้ารหัสและข้อความเรียกค่าไถ่บนเซิร์ฟเวอร์",
+                    "text": "Redis ระบุในอัปเดตวันที่ 22 ธ.ค. เวลา 20:33 UTC (23 ธ.ค. เวลา 03:33 น. กรุงเทพฯ) ว่าพบและจำกัดการเข้าถึงโดยไม่ได้รับอนุญาตที่อาศัยข้อมูลรับรองซึ่งรั่วไหลจากเหตุในระบบพัฒนา บริษัทไม่พบลูกค้าที่ได้รับผลกระทบเพิ่มเติมและไม่พบหลักฐานว่าซอฟต์แวร์ที่เผยแพร่ถูกแก้ไข",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
                     }
                   }
                 ]
@@ -365,14 +365,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Yazio แจ้งข้อมูลผู้ใช้กว่า 26.5 ล้านบัญชีได้รับผลกระทบจากการเข้าถึงระบบวิเคราะห์",
+                    "text": "Sompo Japan ประเมินข้อมูลสูงสุดราว 27.57 ล้านระเบียนอาจรั่วจากระบบผู้รับจ้าง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Yazio เปิดเผยว่าบุคคลภายนอกใช้ Technical Credentials ที่ถูก Compromise เข้าถึง Internal Data Analytics Environment ในเดือนพฤศจิกายน เอกสารแจ้งหน่วยงานกำกับดูแลที่ถูกรายงานในช่วงล่าสุดระบุว่ามีผู้ใช้มากกว่า 26.5 ล้านบัญชีอาจได้รับผลกระทบ",
+                    "text": "Sompo Japan เผยผลสอบเพิ่มเติมวันที่ 21 ธ.ค. หลังพบการเข้าถึงระบบแบบสำรวจ i-entry ของผู้รับจ้างโดยไม่ได้รับอนุญาตเมื่อ 4 ธ.ค. BleepingComputer รายงานรายละเอียดวันที่ 22 ธ.ค. ตามเวลาของสำนักข่าว โดยตัวเลขราว 27.57 ล้านเป็นจำนวนระเบียนสูงสุดที่อาจเกี่ยวข้อง ไม่ใช่จำนวนบุคคล",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -391,7 +391,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-23/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
                     }
                   }
                 ]
