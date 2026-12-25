@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261224-0700",
+  "report_id": "CIB-20261225-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 24 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 2 | High 5\nTop 3: Quantum CatDV · Movable Type · DeskRAT บังกลาเทศ"
+        "text": "Cyber Intel Daily Brief — 25 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 2 | High 4\nTop 3: PaperCut NG/MF · Trellix HX · NHG Health สิงคโปร์"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 24 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 25 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Quantum ยืนยันพบการโจมตี CatDV Server และแนะนำให้อัปเดตทันที",
+                    "text": "PaperCut เตือนพบการโจมตีระบบจัดการงานพิมพ์ที่เปิดสู่อินเทอร์เน็ต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Quantum ยืนยันว่าพบการโจมตีในระบบ CatDV Server 10.8.0 ของลูกค้ารายหนึ่ง และระบุว่าแก้ช่องโหว่แล้วในรุ่น 10.8.1 ต่อมาประกาศ CISA วันที่ 23 ธ.ค. ที่เผยแพร่ผ่านฟีดระบุการเพิ่ม CVE-2026-156441 และ CVE-2026-156442 เข้าบัญชีช่องโหว่ที่ถูกใช้โจมตีจริง (KEV)",
+                    "text": "ปิดการเข้าถึงโดยตรงจากอินเทอร์เน็ต",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Movable Type ออกแพตช์ หลังพบการใช้ช่องโหว่เปิดเผยข้อมูลจริง",
+                    "text": "ThaiCERT ย้ำให้เร่งปิดความเสี่ยง Trellix HX หลังผู้ผลิตยืนยันพบการโจมตี",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Six Apart ออกแพตช์เมื่อ 22 ธ.ค. และแจ้งผ่าน JVN ว่าพบการใช้ CVE-2026-144980 โจมตีจริง ประกาศ CISA วันที่ 23 ธ.ค. ที่เผยแพร่ผ่านฟีดระบุช่องโหว่นี้ในบัญชี KEV โดย JVN ยังระบุช่องโหว่แยกต่างหากที่อาจเปิดให้รันโค้ดจากระยะไกล แต่ไม่ได้ยืนยันการใช้ช่องโหว่รายการหลังโจมตีจริง",
+                    "text": "ตรวจอุปกรณ์และชุดแก้ไขตามรุ่น",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "บังกลาเทศเตือนเอกสารราชการปลอมที่ใช้ในการรณรงค์แพร่มัลแวร์",
+                    "text": "NHG Health ยืนยันข้อมูลส่วนบุคคลราว 1.1 ล้านคนถูกเข้าถึง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "BGD e-GOV CIRT ออกคำเตือนวันที่ 23 ธ.ค. เกี่ยวกับไฟล์แนบที่ปลอมเป็นหนังสือราชการ เอกสารการทูต และเอกสารด้านกลาโหม เพื่อแพร่โปรแกรมควบคุม Windows ที่มีลักษณะคล้าย DeskRAT หน่วยงานระบุว่าหลักฐานที่พบยังไม่ยืนยันว่าหน่วยงานใดในบังกลาเทศติดมัลแวร์สำเร็จ",
+                    "text": "ตรวจสอบการติดต่อผ่านช่องทางทางการ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ผลสอบ Scylla Cloud พบการกลับเข้าระบบด้วยข้อมูลรับรองที่ขโมยไป",
+                    "text": "MongoDB แจ้งช่องโหว่ที่อาจทำให้สูญเสียการควบคุมบัญชีผู้ดูแล",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "NebuSec ผู้สอบสวนเหตุให้ ScyllaDB ระบุว่าผู้บุกรุกเข้าถึงส่วนควบคุมบริการและฐานข้อมูลลูกค้าบางส่วนในช่วง 16–19 ธ.ค. ผู้บุกรุกกลับเข้ามาระหว่างการควบคุมเหตุ ก่อนที่ ScyllaDB จะจำกัดสิทธิ์ของบัญชีคลาวด์ที่เกี่ยวข้อง ผลสอบเผยแพร่วันที่ 22 ธ.ค.",
+                    "text": "จำกัดการเข้าถึงและยืนยันรุ่นแก้ไขกับผู้ผลิต",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Sansec พบสคริปต์จากผู้ให้บริการภายนอกถูกแก้ไขบนเว็บไซต์ชำระเงิน",
+                    "text": "KFC Japan สอบสวนข้อมูลสมาชิกหลังพบเหตุในบริการคลาวด์ภายนอก",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Sansec รายงานว่าพบสคริปต์จากผู้ให้บริการภายนอกที่ถูกแก้ไขบนเว็บไซต์ Barnes & Noble และพบโค้ดดักข้อมูลบัตรในหน้าตะกร้าสินค้าของ DigiCert หลักฐานที่เผยแพร่ไม่ได้ยืนยันว่าทั้งสองแห่งมีข้อมูลบัตรรั่วไหลในขอบเขตเดียวกัน",
+                    "text": "เฝ้าระวังบัตรเติมเงินและข้อความแอบอ้าง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Redis จำกัดการเข้าถึงที่เกิดจากข้อมูลรับรองซึ่งรั่วไหล",
+                    "text": "JFrog พบคลังไฟล์ต้องสงสัยที่มุ่งทดสอบระบบนำเข้าโมเดล AI",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Redis ระบุในอัปเดตวันที่ 22 ธ.ค. เวลา 20:33 UTC (23 ธ.ค. เวลา 03:33 น. กรุงเทพฯ) ว่าพบและจำกัดการเข้าถึงโดยไม่ได้รับอนุญาตที่อาศัยข้อมูลรับรองซึ่งรั่วไหลจากเหตุในระบบพัฒนา บริษัทไม่พบลูกค้าที่ได้รับผลกระทบเพิ่มเติมและไม่พบหลักฐานว่าซอฟต์แวร์ที่เผยแพร่ถูกแก้ไข",
+                    "text": "แยกสภาพแวดล้อมนำเข้าโมเดล",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,62 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 7",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "Sompo Japan ประเมินข้อมูลสูงสุดราว 27.57 ล้านระเบียนอาจรั่วจากระบบผู้รับจ้าง",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "Sompo Japan เผยผลสอบเพิ่มเติมวันที่ 21 ธ.ค. หลังพบการเข้าถึงระบบแบบสำรวจ i-entry ของผู้รับจ้างโดยไม่ได้รับอนุญาตเมื่อ 4 ธ.ค. BleepingComputer รายงานรายละเอียดวันที่ 22 ธ.ค. ตามเวลาของสำนักข่าว โดยตัวเลขราว 27.57 ล้านเป็นจำนวนระเบียนสูงสุดที่อาจเกี่ยวข้อง ไม่ใช่จำนวนบุคคล",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-24/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
                     }
                   }
                 ]
