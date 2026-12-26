@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261225-0700",
+  "report_id": "CIB-20261226-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 25 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 2 | High 4\nTop 3: PaperCut NG/MF · Trellix HX · NHG Health สิงคโปร์"
+        "text": "Cyber Intel Daily Brief — 26 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 1 | High 5\nTop 3: Eclipse Adoptium · Mynaportal ญี่ปุ่น · ศุลกากรเกาหลีใต้"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 25 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 26 ธ.ค. 2569",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "PaperCut เตือนพบการโจมตีระบบจัดการงานพิมพ์ที่เปิดสู่อินเทอร์เน็ต",
+                    "text": "พบการเปลี่ยนลิงก์ดาวน์โหลด Temurin 17 หลังข้อมูลลับของระบบเผยแพร่รั่ว",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ปิดการเข้าถึงโดยตรงจากอินเทอร์เน็ต",
+                    "text": "StepSecurity รายงานว่าเมื่อ 24 ธ.ค. บัญชีอัตโนมัติของ Adoptium ถูกใช้ในกิจกรรมที่ทำให้ข้อมูลลับของกระบวนการเผยแพร่รั่ว และพบรายการดาวน์โหลด Temurin 17 สำหรับ Linux x64 ถูกเปลี่ยนให้ชี้ไปยังแหล่งภายนอกชั่วคราว ผู้แจ้งเหตุในคลังโครงการยืนยันการเปิดเผยข้อมูลลับในคลังอื่นของ Adoptium ด้วย",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-26/"
                     }
                   }
                 ]
@@ -73,11 +73,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 2",
+                    "text": "HIGH · 2",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ThaiCERT ย้ำให้เร่งปิดความเสี่ยง Trellix HX หลังผู้ผลิตยืนยันพบการโจมตี",
+                    "text": "ญี่ปุ่นระงับระบบยื่นคำขอออนไลน์สองส่วน หลังพบการเข้าถึงโดยไม่ได้รับอนุญาต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ตรวจอุปกรณ์และชุดแก้ไขตามรุ่น",
+                    "text": "สำนักงานดิจิทัลญี่ปุ่นเปิดเผยเมื่อ 25 ธ.ค. ว่าพบการเข้าถึงระบบยื่นคำขอผ่าน Mynaportal และระบบจดทะเบียนนิติบุคคลโดยไม่ได้รับอนุญาต ตรวจพบความผิดปกติและระงับบริการที่เกี่ยวข้องตั้งแต่ 19 ธ.ค.",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-26/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "NHG Health ยืนยันข้อมูลส่วนบุคคลราว 1.1 ล้านคนถูกเข้าถึง",
+                    "text": "ศุลกากรเกาหลีใต้ประเมินข้อมูลผู้เดินทางราว 860,000 คนอาจถูกเปิดเผย",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ตรวจสอบการติดต่อผ่านช่องทางทางการ",
+                    "text": "ศุลกากรเกาหลีใต้ระบุในแถลงการณ์ที่ Reuters และ SBS รายงานเมื่อ 25 ธ.ค. ว่าตรวจพบและปิดกั้นการเข้าถึงผิดปกติในระบบสำแดงสัมภาระออนไลน์เมื่อ 22 ธ.ค. หน่วยงานประเมินเบื้องต้นว่าข้อมูลราว 860,000 คนอาจถูกเปิดเผย ส่วนการใช้ AI ยังเป็นข้อสงสัย",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-26/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "MongoDB แจ้งช่องโหว่ที่อาจทำให้สูญเสียการควบคุมบัญชีผู้ดูแล",
+                    "text": "Canonical ออกอัปเดตหลังพบโค้ดแฝงในแพ็กเกจ anacron",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "จำกัดการเข้าถึงและยืนยันรุ่นแก้ไขกับผู้ผลิต",
+                    "text": "Canonical และ Debian ระบุว่าพบโค้ดแฝงใน anacron บางรุ่น ภายใต้ CVE-2026-159651 โดย Canonical ออกอัปเดตสำหรับ Ubuntu 26.10 เมื่อ 25 ธ.ค. และระบุว่า Ubuntu 26.04 LTS และ 24.04 LTS ไม่ได้รับผลกระทบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-26/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "KFC Japan สอบสวนข้อมูลสมาชิกหลังพบเหตุในบริการคลาวด์ภายนอก",
+                    "text": "IKEA Thailand แจ้งลูกค้าหลังพบเหตุข้อมูลในผู้ให้บริการระบบรีวิวสินค้า",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "เฝ้าระวังบัตรเติมเงินและข้อความแอบอ้าง",
+                    "text": "รายงานวันที่ 24 ธ.ค. ซึ่งถ่ายทอดแถลงการณ์ของ IKEA Thailand ระบุว่า Yotpo แจ้งการเข้าถึงและดาวน์โหลดข้อมูลลูกค้าบางส่วนโดยไม่ได้รับอนุญาต เป็นเหตุในระบบผู้ให้บริการรีวิวภายนอก ซึ่ง Ingka Group ยืนยันแยกต่างหากในประกาศของตน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-26/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "JFrog พบคลังไฟล์ต้องสงสัยที่มุ่งทดสอบระบบนำเข้าโมเดล AI",
+                    "text": "Gen Threat Labs พบมัลแวร์ BLINDINGCAN รุ่นใหม่ในการบุกรุกที่ญี่ปุ่น",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "แยกสภาพแวดล้อมนำเข้าโมเดล",
+                    "text": "Gen Threat Labs รายงานผลตรวจการบุกรุกเครื่องหนึ่งในญี่ปุ่นเมื่อเดือนพฤศจิกายน และเชื่อมโยงกับ Lazarus ในการประเมินของผู้วิจัย ข่าวติดตามเผยแพร่ 25 ธ.ค. ผู้วิจัยยังไม่ทราบช่องทางที่ใช้เข้าถึงเครื่องครั้งแรก",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-25/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-26/"
                     }
                   }
                 ]
