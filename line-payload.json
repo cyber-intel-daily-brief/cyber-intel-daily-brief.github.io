@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261228-0700",
+  "report_id": "CIB-20261229-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 28 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 0 | High 6\nTop 3: Electrolux ออสเตรเลีย · Vodafone สหราชอาณาจักร · Credit Saison ญี่ปุ่น"
+        "text": "Cyber Intel Daily Brief — 29 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 2 | High 5\nTop 3: HaloPSA · Apache ActiveMQ · Maybank Singapore"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 28 ธ.ค. 2569",
+        "altText": "Cyber Intel Daily Brief — 29 ธ.ค. 2569 (รอบ 07:00 น.)",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -18,11 +18,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 1",
+                    "text": "CRITICAL · 1",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Electrolux แจ้งเหตุที่ร้านค้าออนไลน์ 5 แห่ง ลูกค้าราว 18,000 รายอาจได้รับผลกระทบ",
+                    "text": "Halo ยืนยันพบการโจมตีระบบ HaloPSA ที่ติดตั้งเองและยังไม่อัปเดต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Electrolux ระบุในแถลงการณ์ที่ Reuters และ ABC รายงานว่า พบสคริปต์ที่เปลี่ยนเส้นทางจากหน้าชำระเงินของร้านค้าออนไลน์ 5 แห่งในออสเตรเลียไปยังแบบฟอร์มที่ไม่ได้รับอนุญาต บริษัทระบุว่ามีการใช้สิทธิ์เข้าถึงของผู้รับจ้างรายหนึ่ง และประเมินว่าลูกค้าราว 18,000 รายอาจได้รับผลกระทบ ไม่ใช่ยอดยืนยันการรั่วไหล",
+                    "text": "Halo ยืนยันว่าพบการโจมตีระบบที่ลูกค้าติดตั้งเองบางแห่งซึ่งยังไม่ได้อัปเดต ผู้ผลิตระบุว่าได้ติดตั้งชุดแก้ไขและเปิดระบบที่ตนให้บริการกลับแล้ว โดยยังไม่พบหลักฐานการบุกรุกในระบบที่ผู้ผลิตดูแล ณ เวลาประกาศ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-29/"
                     }
                   }
                 ]
@@ -73,11 +73,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#C2410C",
+                "backgroundColor": "#B91C1C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "HIGH · 2",
+                    "text": "CRITICAL · 2",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Vodafone ยืนยันการเข้าถึงข้อมูลลูกค้าบางส่วน บริการสื่อสารไม่หยุดชะงัก",
+                    "text": "Apache ActiveMQ Classic ออกชุดแก้ไขช่องโหว่วิกฤตสำหรับระบบที่เปิด WebSocket",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Vodafone ระบุในแถลงการณ์ที่ส่งให้ Reuters ว่าตรวจพบการเข้าถึงระบบดิจิทัลบางส่วนโดยไม่ได้รับอนุญาตเมื่อ 22 ธ.ค. บริษัทนำระบบที่เกี่ยวข้องออกจากการให้บริการ และยืนยันว่าบุคคลภายนอกเข้าถึงข้อมูลบางส่วนของลูกค้าบางราย",
+                    "text": "Apache Software Foundation ระบุว่าช่องโหว่ CVE-2026-149118 อาจทำให้ผู้ที่เข้าถึงตัวเชื่อมต่อ WebSocket ที่เปิดใช้งานรันโค้ดบนระบบรับส่งข้อความได้โดยไม่ต้องเข้าสู่ระบบ การตั้งค่ามาตรฐานไม่ได้เปิดตัวเชื่อมต่อนี้ไว้ และยังไม่พบรายงานยืนยันการโจมตีจากแหล่งที่ตรวจสอบ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-29/"
                     }
                   }
                 ]
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Credit Saison ยืนยันบันทึกระบบถูกนำออกและเพิกถอนโทเคนยืนยันตัวตนบางบริการ",
+                    "text": "Maybank Singapore จำกัดบริการผ่านเว็บหลังพบการโอนเงินโดยไม่ได้รับอนุญาต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Credit Saison แจ้งเมื่อ 27 ธ.ค. ว่าพบการเข้าถึงระบบเฝ้าระวังภายในโดยไม่ได้รับอนุญาตเมื่อ 24 ธ.ค. และยืนยันว่าบุคคลภายนอกได้บันทึกระบบบางส่วน บริษัทหยุดระบบที่เกี่ยวข้องและเพิกถอนโทเคนยืนยันตัวตนของบริการบางรายการแล้ว",
+                    "text": "Maybank Singapore ระบุว่าพบกิจกรรมผิดปกติเมื่อ 24 ธ.ค. และจำกัดการเข้าถึงเว็บ Maybank2u SG ตั้งแต่ 25 ธ.ค. ธนาคารระบุว่าลูกค้าประมาณ 1,160 รายได้รับผลกระทบ โดย 138 รายมีการโอนเงินโดยไม่ได้รับอนุญาต รวม 227,000 ดอลลาร์สิงคโปร์",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-29/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "ตำรวจนิวซีแลนด์สอบสวนเหตุในระบบที่จัดหาโดยผู้ให้บริการภายนอก",
+                    "text": "Mistral AI แจ้งผู้ใช้หลังพบการเข้าถึงสภาพแวดล้อม Vibe บางส่วนโดยไม่ได้รับอนุญาต",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ผู้บริหารด้านเทคโนโลยีของตำรวจนิวซีแลนด์ให้ข้อมูลแก่ RNZ ว่าพบกิจกรรมต้องสงสัยเมื่อ 24 ธ.ค. ในระบบหนึ่งที่จัดหาโดยผู้ให้บริการภายนอก ผู้ให้บริการและทีมความมั่นคงปลอดภัยไซเบอร์ของตำรวจแยกระบบเพื่อควบคุมเหตุแล้ว",
+                    "text": "Mistral ยืนยันกับ Reuters ว่าเกิดเหตุในสภาพแวดล้อมประมวลผลแยกบางส่วนและควบคุมเหตุได้ภายในไม่กี่ชั่วโมง ตามหนังสือแจ้งลูกค้าที่สื่อได้รับ มีการเข้าถึงสภาพแวดล้อม Vibe จำนวนจำกัดในช่วงต้นเดือนพฤศจิกายน",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-29/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "มหาวิทยาลัยแอริโซนาจำกัดการเข้าถึงระบบสำคัญหลังเหตุไซเบอร์",
+                    "text": "Springer Nature ระงับเว็บไซต์และระบบเผยแพร่บางส่วนระหว่างสอบสวนเหตุ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "มหาวิทยาลัยแอริโซนาแจ้งว่าเกิดเหตุเมื่อ 24 ธ.ค. และระงับการเข้าถึงระบบที่ใช้บัญชี NetID เป็นมาตรการป้องกัน อัปเดตวันที่ 27 ธ.ค. ตามเวลาท้องถิ่นระบุว่าระบบงานองค์กรรวมถึง UAWifi ยังไม่พร้อมใช้งาน",
+                    "text": "Springer Nature ระบุว่าพบหลักฐานเหตุด้านความมั่นคงปลอดภัยไซเบอร์เมื่อ 24 ธ.ค. และปิดหลายระบบเป็นมาตรการป้องกัน ตามประกาศของบริษัท เว็บไซต์และระบบเผยแพร่ยังถูกระงับ และบริษัทคาดว่าจะทยอยคืนการเข้าถึง",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-29/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Rogers แจ้งเหตุเข้าถึงระบบบริการลูกค้าอินเทอร์เน็ตและโทรทัศน์",
+                    "text": "หน่วยงานชุมชนภาษาฝรั่งเศสของเบลเยียมแจ้งเหตุไซเบอร์กระทบบริการบางส่วน",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Rogers ระบุในคำชี้แจงต่อสื่อว่าบุคคลภายนอกเข้าถึงระบบภายในที่พนักงานใช้บริการลูกค้าอินเทอร์เน็ตและโทรทัศน์บางพื้นที่ในแคนาดา บริษัทตรวจพบเหตุเมื่อ 20 ธ.ค. และแจ้งหน่วยงานบังคับใช้กฎหมายแล้ว",
+                    "text": "ตามคำแถลงของประธานฝ่ายบริหารที่ Reuters รายงาน หน่วยงานชุมชนภาษาฝรั่งเศสของเบลเยียมเผชิญเหตุด้านความมั่นคงปลอดภัยไซเบอร์ ทำให้บริการบางส่วนเข้าไม่ได้หรือเข้าถึงยาก หน่วยงานได้เพิ่มมาตรการป้องกันและกำลังสอบสวนสาเหตุ",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,7 +336,62 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-28/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-29/"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "bubble",
+              "size": "kilo",
+              "header": {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#C2410C",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "HIGH · 7",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "size": "sm"
+                  }
+                ]
+              },
+              "body": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "Axis Bank แจ้งตลาดหลักทรัพย์ว่าพบเหตุด้านความมั่นคงปลอดภัยไซเบอร์",
+                    "weight": "bold",
+                    "size": "md",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Axis Bank แจ้งตลาดหลักทรัพย์อินเดียเมื่อ 27 ธ.ค. ว่าตรวจพบเหตุด้านความมั่นคงปลอดภัยไซเบอร์และกำลังประเมินรายละเอียด ธนาคารระบุว่าเบื้องต้นการดำเนินงานยังไม่ถูกกระทบ",
+                    "size": "sm",
+                    "color": "#475569",
+                    "wrap": true,
+                    "margin": "md"
+                  }
+                ]
+              },
+              "footer": {
+                "type": "box",
+                "layout": "vertical",
+                "contents": [
+                  {
+                    "type": "button",
+                    "style": "primary",
+                    "color": "#0B1E38",
+                    "action": {
+                      "type": "uri",
+                      "label": "ดูรายละเอียดเต็ม",
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-29/"
                     }
                   }
                 ]
