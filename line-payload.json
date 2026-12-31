@@ -1,14 +1,14 @@
 {
-  "report_id": "CIB-20261230-0700",
+  "report_id": "CIB-20261231-0700",
   "broadcast": {
     "messages": [
       {
         "type": "text",
-        "text": "Cyber Intel Daily Brief — 30 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 3 | High 5\nTop 3: Citrix Endpoint Management · PaperCut NG/MF · SonicWall SMA 1000"
+        "text": "Cyber Intel Daily Brief — 31 ธ.ค. 2569 (รอบ 07:00 น.)\nCritical 2 | High 4\nTop 3: Trellix HX · VMware vCenter · Mazda"
       },
       {
         "type": "flex",
-        "altText": "Cyber Intel Daily Brief — 30 ธ.ค. 2569 (รอบ 07:00 น.)",
+        "altText": "Cyber Intel Daily Brief — 31 ธ.ค. 2569 (รอบ 07:00 น.)",
         "contents": {
           "type": "carousel",
           "contents": [
@@ -35,14 +35,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Citrix ยืนยันข้อมูลลูกค้าถูกคัดลอกจากระบบจัดการอุปกรณ์บนคลาวด์",
+                    "text": "CISA ขึ้นบัญชีช่องโหว่ Trellix HX สามรายการที่ถูกใช้โจมตีจริง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Citrix ยืนยันว่าผู้โจมตีเข้าถึงระบบ Citrix Endpoint Management (CEM) Cloud เมื่อ 24 ธ.ค. และคัดลอกข้อมูลของลูกค้าบางราย บริษัทระงับการเข้าถึง สร้างระบบใหม่ และแจ้งลูกค้าที่ได้รับผลกระทบแล้ว",
+                    "text": "CISA เพิ่ม CVE-2026-13403, CVE-2026-107101 และ CVE-2026-107105 ในบัญชีช่องโหว่ที่ถูกใช้โจมตีจริงเมื่อ 30 ธ.ค. เป็นข้อมูลยืนยันเพิ่มเติมจากคำเตือน Trellix HX ที่รายงานไปเมื่อ 25 ธ.ค.",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -61,7 +61,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-31/"
                     }
                   }
                 ]
@@ -90,14 +90,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "PaperCut ออกรุ่นแก้ไขหลังรายงานโจมตีเซิร์ฟเวอร์งานพิมพ์",
+                    "text": "CISA ยืนยันพบการใช้ช่องโหว่ VMware vCenter อีกช่องโหว่หนึ่งโจมตีจริง",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ต่อเนื่องจากคำเตือนที่รายงานในฉบับ 25 ธ.ค. ผู้ผลิตเผยแพร่ PaperCut NG/MF 26.0.8 และ 25.0.15 แล้ว พร้อมระบุว่าพบการโจมตีแบบมุ่งเป้าต่อเซิร์ฟเวอร์ที่เปิดสู่อินเทอร์เน็ต และยืนยันว่าการใช้ช่องโหว่ร่วมกันอาจทำให้รันโค้ดบนเซิร์ฟเวอร์ได้",
+                    "text": "CISA เพิ่ม CVE-2026-149566 ในบัญชี KEV เมื่อ 30 ธ.ค. ช่องโหว่นี้เปิดให้ผู้ที่เข้าถึงเครือข่ายและมีสิทธิ์ผู้ดูแลรันคำสั่งบน vCenter ได้ เป็นคนละช่องโหว่กับกรณีข้ามการยืนยันตัวตนที่รายงานก่อนหน้านี้",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -116,7 +116,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-31/"
                     }
                   }
                 ]
@@ -128,11 +128,11 @@
               "header": {
                 "type": "box",
                 "layout": "vertical",
-                "backgroundColor": "#B91C1C",
+                "backgroundColor": "#C2410C",
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CRITICAL · 3",
+                    "text": "HIGH · 3",
                     "color": "#FFFFFF",
                     "weight": "bold",
                     "size": "sm"
@@ -145,14 +145,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "CISA ขึ้นบัญชีช่องโหว่ SonicWall SMA 1000 ที่ถูกใช้โจมตีจริง",
+                    "text": "Mazda ยืนยันระบบยืนยันตัวตนถูกเข้าถึง ข้อมูลบัญชีอาจรั่วไหล",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "CISA เพิ่ม CVE-2026-152654 ของอุปกรณ์ SonicWall SMA 1000 ในบัญชีช่องโหว่ที่มีหลักฐานว่าถูกใช้โจมตีจริง ช่องโหว่นี้กระทบส่วนจัดการอุปกรณ์ ไม่ใช่ข้อสรุปว่าอุปกรณ์ทุกเครื่องถูกบุกรุก",
+                    "text": "Mazda ยืนยันว่าพบการเข้าถึงเซิร์ฟเวอร์ยืนยันตัวตนภายในโดยไม่ได้รับอนุญาต ข้อมูลบัญชีพนักงานและคู่ค้าอาจได้รับผลกระทบสูงสุด 10,831 ระเบียน ตัวเลขนี้รวมรายการซ้ำและไม่ใช่จำนวนผู้เสียหายที่ยืนยันแล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -171,7 +171,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-31/"
                     }
                   }
                 ]
@@ -200,14 +200,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Ansible Galaxy ปิดคลังชุดงานอัตโนมัติระหว่างสอบสวนเหตุไซเบอร์",
+                    "text": "สำนักงานรัฐบาลสโลวาเกียยืนยันเหตุโจมตีระบบสารสนเทศ",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "ทีม Ansible Community ยืนยันเหตุด้านความมั่นคงปลอดภัยของ Ansible Galaxy และแจ้งว่าได้ปิดบริการ เปลี่ยนข้อมูลรับรอง และยกเลิกเซสชันเดิมระหว่างสอบสวน",
+                    "text": "สำนักงานรัฐบาลสโลวาเกียแจ้งว่าระบบตรวจพบการโจมตี และได้เพิ่มการเฝ้าระวังเครือข่ายพร้อมดำเนินมาตรการป้องกันการลุกลาม",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -226,7 +226,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-31/"
                     }
                   }
                 ]
@@ -255,14 +255,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Alphabet แจ้งว่ารหัสซอฟต์แวร์ Gemini สองรุ่นถูกคัดลอกจากระบบทดสอบ",
+                    "text": "สหพันธ์ฟุตบอลสเปนแจ้งเหตุโจมตีระบบจัดการใบอนุญาต Fénix",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Alphabet เปิดเผยในแบบ 8-K ว่ามีผู้บุกรุกระบบทดสอบบนคลาวด์ของ Google เมื่อ 24–25 ธ.ค. ผ่านช่องโหว่ที่เกี่ยวข้องกับข้อมูลรับรองของพนักงาน และได้สำเนารหัสซอฟต์แวร์ของ Gemini 4 Hydrogen และ Gemini 4 Carbon",
+                    "text": "สหพันธ์ฟุตบอลสเปน (RFEF) แจ้งเหตุโจมตีระบบจัดการใบอนุญาต Fénix ต่อหน่วยงานคุ้มครองข้อมูลและหน่วยงานที่เกี่ยวข้อง พร้อมให้ตรวจสอบทางนิติวิทยาศาสตร์",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -281,7 +281,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-31/"
                     }
                   }
                 ]
@@ -310,14 +310,14 @@
                 "contents": [
                   {
                     "type": "text",
-                    "text": "Singapore Pools แจ้งข้อมูลยืนยันตัวตนราว 494,000 รายถูกเข้าถึง",
+                    "text": "Jio Financial ยืนยันเหตุไซเบอร์ในระบบผู้ให้บริการของธนาคารลูก",
                     "weight": "bold",
                     "size": "md",
                     "wrap": true
                   },
                   {
                     "type": "text",
-                    "text": "Singapore Pools ระบุในคำแถลงเมื่อ 29 ธ.ค. ว่าตรวจพบเหตุในระบบยืนยันตัวตนที่ใช้เปิดหรือเปิดใช้งานบัญชีอีกครั้ง ข้อมูลส่วนบุคคลที่ถูกเข้าถึงครอบคลุมราว 494,000 ราย",
+                    "text": "Jio Financial Services ชี้แจงว่าตรวจพบเหตุในระบบผู้ให้บริการของ Jio Payments Bank เมื่อ 19 ธ.ค. ระบบดังกล่าวถูกปิดภายใน 32 นาทีหลังตรวจพบ และบริษัทแจ้งหน่วยงานกำกับแล้ว",
                     "size": "sm",
                     "color": "#475569",
                     "wrap": true,
@@ -336,117 +336,7 @@
                     "action": {
                       "type": "uri",
                       "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-30/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 7",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "รัฐไวโอมิงทยอยกู้บริการออนไลน์หลังเหตุโจมตีระบบภาครัฐ",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "หน่วยงานเทคโนโลยีของรัฐไวโอมิงระบุว่าได้แยกเว็บเซิร์ฟเวอร์และแอปพลิเคชันบางส่วนออกจากเครือข่ายหลังเกิดเหตุ หน่วยงานได้ควบคุมเหตุแล้วและกำลังทยอยกู้ระบบภายหลังตรวจสอบความปลอดภัย",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-30/"
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "type": "bubble",
-              "size": "kilo",
-              "header": {
-                "type": "box",
-                "layout": "vertical",
-                "backgroundColor": "#C2410C",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "HIGH · 8",
-                    "color": "#FFFFFF",
-                    "weight": "bold",
-                    "size": "sm"
-                  }
-                ]
-              },
-              "body": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "Endowus แจ้งข้อมูลลูกค้าบางส่วนถูกดาวน์โหลดผ่านสิทธิ์ผู้ให้บริการภายนอก",
-                    "weight": "bold",
-                    "size": "md",
-                    "wrap": true
-                  },
-                  {
-                    "type": "text",
-                    "text": "Endowus แจ้งว่าบุคคลที่ไม่ได้รับอนุญาตใช้สิทธิ์ของผู้ให้บริการ Nightfall ดาวน์โหลดไฟล์ภายในเมื่อ 24 ธ.ค. บางไฟล์มีข้อมูลส่วนบุคคลของลูกค้า บริษัทกำลังติดต่อผู้ได้รับผลกระทบโดยตรง",
-                    "size": "sm",
-                    "color": "#475569",
-                    "wrap": true,
-                    "margin": "md"
-                  }
-                ]
-              },
-              "footer": {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "button",
-                    "style": "primary",
-                    "color": "#0B1E38",
-                    "action": {
-                      "type": "uri",
-                      "label": "ดูรายละเอียดเต็ม",
-                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-30/"
+                      "uri": "https://cyber-intel-daily-brief.github.io/archive/2026-12-31/"
                     }
                   }
                 ]
